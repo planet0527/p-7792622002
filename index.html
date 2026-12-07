@@ -731,6 +731,10 @@ h1,h2,h3,.top .tt b,.result .big,.ks b,.fact b,.zc h3,.sh,.zh,.guide h2,.stat .v
 .qbar{flex:0 0 40%;height:8px;border-radius:9px;background:var(--line);overflow:hidden;align-self:center}.qbar i{display:block;height:100%;background:var(--uc,var(--acc))}
 .rcode{display:block;font-family:var(--mono,monospace);font-size:11.5px;color:var(--mute);margin-top:2px}
 .qclock{display:inline-block;margin-left:6px;padding:0 7px;border-radius:8px;background:var(--line);font-variant-numeric:tabular-nums;font-size:12px}.qclock.over{background:#ffe1a8;color:#8a5a00}
+.qcode.qwrap{white-space:normal;overflow-x:visible}
+.qwrap .cl{display:block;white-space:pre-wrap;overflow-wrap:anywhere;padding-left:calc(var(--ind)*1ch + 2.2em);text-indent:-2.2em}
+.xsteps li,.exp p,.xpt,.xtrap,.rq{overflow-wrap:anywhere}
+.hintw{margin:-4px 0 10px}.hintb{border:0;background:none;color:var(--acc);font-weight:700;font-size:13.5px;padding:4px 0;cursor:pointer}.hintx{padding:8px 12px;border-radius:10px;background:#fff8d6;border:1px solid #f0d77a;font-size:14px}
 .top .in{padding-top:calc(10px + env(safe-area-inset-top))}
 .wrap{padding-left:calc(16px + env(safe-area-inset-left));padding-right:calc(16px + env(safe-area-inset-right))}
 </style>
@@ -3690,6 +3694,7 @@ function xNext(b){const box=b.parentNode,li=box.querySelectorAll('li'),n=+box.da
  if(n+1>=li.length)b.remove();else b.textContent='手を動かして次へ（'+(n+1)+' / '+li.length+'）'}
 
 function codeHint(c){const L=c.split('\n').map(x=>x.trim()).filter(x=>x&&!/^(end|else|return|○|整数型|文字列型|論理型|実数型|do$)/.test(x));return (L.slice(-1)[0]||c.split('\n')[0]).slice(0,32)}
+function qcodeHTML(c){return '<div class="qcode qwrap">'+c.split('\n').map(l=>{const m=l.match(/^ */)[0].length;return '<span class="cl" style="--ind:'+m+'">'+(l.trim()?hi(l.slice(m)):'&nbsp;')+'</span>'}).join('')+'</div>'}
 /* ---- quiz engine ---- */
 function runQuiz(qs,{title,small,lessonId,back}){
  stopTimer();keyHandler=null;
@@ -3701,12 +3706,13 @@ function runQuiz(qs,{title,small,lessonId,back}){
   let h=topbar(small,title,back)+'<div class="wrap">';
   h+='<div class="qhead"><span>問 '+(st.i+1)+' / '+qs.length+(lessonId?'':'　・ '+esc(q.from))+(q.code&&!lessonId?' <span class="qclock" id="qclock" title="本番は1問5分が目安">0:00</span>':'')+'</span>'+(qs.length>15?'<span class="qbar"><i style="width:'+(st.i/qs.length*100)+'%"></i></span>':'<span class="dots">'+qs.map((_,k)=>'<i class="'+(k<st.i?(st.res[k]?'ok':'ng'):k===st.i?'now':'')+'"></i>').join('')+'</span>')+'</div>';
   h+='<div class="qtext">'+esc(q.q).replace(/\n/g,'<br>')+'</div>';
-  if(q.code)h+='<div class="qcode">'+q.code.split('\n').map(hi).join('\n')+'</div>';
+  if(q.code)h+=qcodeHTML(q.code);
+  if(q.p)h+='<div class="hintw"><button type="button" class="hintb" onclick="this.nextElementSibling.hidden=false;this.remove()">💡 ヒントを見る</button><div class="hintx" hidden>💡 '+esc(q.p)+'</div></div>';
   h+='<div class="choices">'+opts.map((o,k)=>'<button class="ch" data-k="'+k+'"><span class="lb">'+KANA[k]+'</span><span class="tx">'+esc(o.t)+'</span></button>').join('')+'</div><div id="exp"></div></div>';
   app.innerHTML=h;ctrl.innerHTML='';window.scrollTo(0,0);
   if(window._qt)clearInterval(window._qt);window._qt=null;const qc=document.getElementById('qclock');
   if(qc){const t0=Date.now();window._qt=setInterval(()=>{const e=Math.floor((Date.now()-t0)/1000);qc.textContent=Math.floor(e/60)+':'+String(e%60).padStart(2,'0');qc.classList.toggle('over',e>=300)},1000)}
-  app.querySelectorAll('.ch').forEach(b=>b.onclick=()=>{if(window._qt){clearInterval(window._qt);window._qt=null}
+  app.querySelectorAll('.ch').forEach(b=>b.onclick=()=>{if(window._qt){clearInterval(window._qt);window._qt=null}const hb=app.querySelector('.hintb');if(hb)hb.remove();
    const k=+b.dataset.k,ok=opts[k].ok;st.res[st.i]=ok;if(ok){burst(b);floatXP(b,10)}
    app.querySelectorAll('.ch').forEach((x,j)=>{x.disabled=true;if(opts[j].ok)x.classList.add('ok');else if(j===k)x.classList.add('ng')});
    if(ok){P.wrong=P.wrong.filter(x=>x!==q.id);P.okq=P.okq||{};P.okq[q.id]=1}else if(!P.wrong.includes(q.id))P.wrong.push(q.id);save();
@@ -3864,7 +3870,7 @@ function runMock(n,mins){
   let h='<div class="mtop"><div class="in"><b id="mclock" class="mono"></b><span id="mpace" class="mpace"></span><button class="msub" id="msub">提出</button></div><div class="mbarw"><i id="mbar"></i></div></div><div class="wrap">';
   h+='<div class="qhead"><span>問 '+(M.i+1)+' / '+n+'　・ '+(q.cat==='sec'?'セキュリティ':'アルゴリズム')+'</span></div>';
   h+='<div class="qtext">'+esc(q.q).replace(/\n/g,'<br>')+'</div>';
-  if(q.code)h+='<div class="qcode">'+q.code.split('\n').map(hi).join('\n')+'</div>';
+  if(q.code)h+=qcodeHTML(q.code);
   h+='<div class="choices">'+o.map((c,k)=>'<button class="ch'+(M.ans[M.i]===k?' sel':'')+'" data-k="'+k+'"><span class="lb">'+KANA[k]+'</span><span class="tx">'+esc(c.t)+'</span></button>').join('')+'</div>';
   h+='<div class="pal">'+M.qs.map((_,k)=>'<button class="'+(k===M.i?'now ':'')+(M.ans[k]!==null?'done':'')+'" data-j="'+k+'">'+(k+1)+'</button>').join('')+'</div></div>';
   app.innerHTML=h;window.scrollTo(0,0);
@@ -3893,7 +3899,7 @@ function finishMock(M,timeup){
  h+='<div class="vlabel">1問ずつの見直し(かかった時間つき。5分を超えた問題は⏱)</div>';
  M.qs.forEach((q,k)=>{const sec=Math.round(M.spent[k]/1000),o=M.opts[k],a=M.ans[k];
   h+='<details class="mrev '+(res[k]?'ok':'ng')+'"><summary><span class="mk">'+(res[k]?'○':'✕')+'</span><span class="mq">問'+(k+1)+'　'+esc(q.q.split('\n')[0]).slice(0,40)+'</span><span class="mt">'+(sec>=300?'⏱':'')+Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0')+'</span></summary>'+
-   (q.code?'<div class="qcode">'+q.code.split('\n').map(hi).join('\n')+'</div>':'')+
+   (q.code?qcodeHTML(q.code):'')+
    '<p class="mya">あなたの答え：'+(a===null?'<b style="color:var(--ng)">未回答</b>':esc(o[a].t))+'</p><p class="mca">正解：<b>'+esc(q.c[0])+'</b></p>'+expBody(q)+(TT[q.id]?miniTable(TT[q.id]):'')+termFigHTML(q,q.id.split('-')[0])+'</details>'});
  h+='</div>';app.innerHTML=h;window.scrollTo(0,0);
  ctrl.innerHTML='<div class="ctrl"><div class="in"><button class="cb" style="flex:1" onclick="go(\'review\')">間違えた問題を復習</button><button class="cb main" onclick="go(\'moshi\')">もう一度</button></div></div>';
