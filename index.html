@@ -729,6 +729,8 @@ h1,h2,h3,.top .tt b,.result .big,.ks b,.fact b,.zc h3,.sh,.zh,.guide h2,.stat .v
 .pcard small{color:var(--mute)}.pbtn{display:flex;gap:8px;margin-top:10px}.pbtn .cb{flex:1}
 @media (prefers-reduced-motion:reduce){.xsteps li.pop{animation:none}}
 .qbar{flex:0 0 40%;height:8px;border-radius:9px;background:var(--line);overflow:hidden;align-self:center}.qbar i{display:block;height:100%;background:var(--uc,var(--acc))}
+.rcode{display:block;font-family:var(--mono,monospace);font-size:11.5px;color:var(--mute);margin-top:2px}
+.qclock{display:inline-block;margin-left:6px;padding:0 7px;border-radius:8px;background:var(--line);font-variant-numeric:tabular-nums;font-size:12px}.qclock.over{background:#ffe1a8;color:#8a5a00}
 .top .in{padding-top:calc(10px + env(safe-area-inset-top))}
 .wrap{padding-left:calc(16px + env(safe-area-inset-left));padding-right:calc(16px + env(safe-area-inset-right))}
 </style>
@@ -2338,7 +2340,7 @@ const BANK={};
 Object.values(LESSONS).forEach(l=>(l.quiz||[]).forEach((q,i)=>{q.id=l.id+'-'+i;q.from=l.title;BANK[q.id]=q}));
 DRILL.forEach((q,i)=>{q.id='d-'+i;q.from=q.cat==='sec'?'セキュリティ':'実戦ドリル';BANK[q.id]=q});
 QX.forEach(q=>{q.from=['','擬似言語','アルゴリズム','データ構造','セキュリティ'][q.u]+'演習';if(!q.cat)q.cat='algo';BANK[q.id]=q});
-Object.values(BANK).forEach(q=>{if(!q.cat)q.cat=q.id.startsWith('sec-')?'sec':q.id.startsWith('intro-')?'intro':'algo'});
+Object.values(BANK).forEach(q=>{if(!q.cat){const lid=q.id.split('-')[0];q.cat=UNITS[4].ids.includes(lid)?'sec':lid==='intro'?'intro':'algo'}});
 const ORDER=UNITS.flatMap(u=>u.ids);
 Object.values(BANK).forEach(q=>{if(q.u!==undefined)return;const lid=q.id.split('-')[0];const ui=UNITS.findIndex(u=>u.ids.includes(lid));q.u=ui>=0?ui:(q.cat==='sec'?4:2)});
 DRILL.forEach(q=>{if(q.cat==='sec')return;const t=q.q+(q.code||'');q.u=/スタック|キュー|木|ハッシュ|リスト|ヒープ|グラフ/.test(t)?3:/ソート|探索|再帰|互除|素数|併合|マージ|パターン|lower|upper|二分/.test(t)?2:1});
@@ -3369,7 +3371,7 @@ function roadHTML(){const units=UNITS.slice(1);const cur=units.findIndex(u=>u.id
 
 /* ================= views ================= */
 let timer=null;
-function stopTimer(){if(timer){clearInterval(timer);timer=null}}
+function stopTimer(){if(timer){clearInterval(timer);timer=null}if(window._qt){clearInterval(window._qt);window._qt=null}}
 function topbar(small,title,back){return '<div class="top"><div class="in"><button class="back" onclick="go(\''+(back||'home')+'\')" aria-label="戻る">←</button><div class="tt"><small>'+small+'</small><b>'+title+'</b></div></div></div>'}
 
 function viewHome(){
@@ -3675,11 +3677,11 @@ function traceTable(steps,cur){
 
 
 /* ---- 解説(ポイント → 手順 → よくあるミス) ---- */
-function qSteps(q){if(q.steps)return q.steps;const ss=(q.e||'').split(/(?<=。)/).map(x=>x.trim()).filter(Boolean);return ss.length>=2?ss:null}
+function qSteps(q){if(q.steps)return q.steps;const ss=[];(q.e||'').split(/(?<=。)/).map(x=>x.trim()).filter(Boolean).forEach(t=>{if(ss.length&&(t.length<10||/^[)）」]/.test(t)))ss[ss.length-1]+=t;else ss.push(t)});return ss.length>=2?ss:null}
 function expBody(q){
  const steps=qSteps(q);let h='';
  if(q.p)h+='<div class="xpt"><b>ポイント</b>'+esc(q.p)+'</div>';
- if(steps){h+='<div class="xsteps" data-n="1"><div class="xsl">解き方</div><ol>'+steps.map((t,i)=>'<li'+(i?' class="hid"':'')+'>'+esc(t)+'</li>').join('')+'</ol>'+(steps.length>1?'<button type="button" class="xnext" onclick="xNext(this)">手を動かして次へ（1 / '+steps.length+'）</button>':'')+'</div>';
+ if(steps){h+='<div class="xsteps" data-n="1"><div class="xsl">解き方</div><ol aria-live="polite">'+steps.map((t,i)=>'<li'+(i?' class="hid"':'')+'>'+esc(t)+'</li>').join('')+'</ol>'+(steps.length>1?'<button type="button" class="xnext" onclick="xNext(this)">手を動かして次へ（1 / '+steps.length+'）</button>':'')+'</div>';
   if(q.steps&&q.e)h+='<p class="xsum">'+esc(q.e)+'</p>'}
  else h+='<p>'+esc(q.e)+'</p>';
  if(q.trap)h+='<div class="xtrap"><b>よくあるミス</b>'+esc(q.trap)+'</div>';
@@ -3687,6 +3689,7 @@ function expBody(q){
 function xNext(b){const box=b.parentNode,li=box.querySelectorAll('li'),n=+box.dataset.n;if(n<li.length){li[n].classList.remove('hid');li[n].classList.add('pop');box.dataset.n=n+1}
  if(n+1>=li.length)b.remove();else b.textContent='手を動かして次へ（'+(n+1)+' / '+li.length+'）'}
 
+function codeHint(c){const L=c.split('\n').map(x=>x.trim()).filter(x=>x&&!/^(end|else|return|○|整数型|文字列型|論理型|実数型|do$)/.test(x));return (L.slice(-1)[0]||c.split('\n')[0]).slice(0,32)}
 /* ---- quiz engine ---- */
 function runQuiz(qs,{title,small,lessonId,back}){
  stopTimer();keyHandler=null;
@@ -3696,12 +3699,14 @@ function runQuiz(qs,{title,small,lessonId,back}){
   const q=qs[st.i];
   const opts=shuffle(q.c.map((t,k)=>({t,ok:k===0})));
   let h=topbar(small,title,back)+'<div class="wrap">';
-  h+='<div class="qhead"><span>問 '+(st.i+1)+' / '+qs.length+(lessonId?'':'　・ '+esc(q.from))+'</span>'+(qs.length>15?'<span class="qbar"><i style="width:'+(st.i/qs.length*100)+'%"></i></span>':'<span class="dots">'+qs.map((_,k)=>'<i class="'+(k<st.i?(st.res[k]?'ok':'ng'):k===st.i?'now':'')+'"></i>').join('')+'</span>')+'</div>';
+  h+='<div class="qhead"><span>問 '+(st.i+1)+' / '+qs.length+(lessonId?'':'　・ '+esc(q.from))+(q.code&&!lessonId?' <span class="qclock" id="qclock" title="本番は1問5分が目安">0:00</span>':'')+'</span>'+(qs.length>15?'<span class="qbar"><i style="width:'+(st.i/qs.length*100)+'%"></i></span>':'<span class="dots">'+qs.map((_,k)=>'<i class="'+(k<st.i?(st.res[k]?'ok':'ng'):k===st.i?'now':'')+'"></i>').join('')+'</span>')+'</div>';
   h+='<div class="qtext">'+esc(q.q).replace(/\n/g,'<br>')+'</div>';
   if(q.code)h+='<div class="qcode">'+q.code.split('\n').map(hi).join('\n')+'</div>';
   h+='<div class="choices">'+opts.map((o,k)=>'<button class="ch" data-k="'+k+'"><span class="lb">'+KANA[k]+'</span><span class="tx">'+esc(o.t)+'</span></button>').join('')+'</div><div id="exp"></div></div>';
   app.innerHTML=h;ctrl.innerHTML='';window.scrollTo(0,0);
-  app.querySelectorAll('.ch').forEach(b=>b.onclick=()=>{
+  if(window._qt)clearInterval(window._qt);window._qt=null;const qc=document.getElementById('qclock');
+  if(qc){const t0=Date.now();window._qt=setInterval(()=>{const e=Math.floor((Date.now()-t0)/1000);qc.textContent=Math.floor(e/60)+':'+String(e%60).padStart(2,'0');qc.classList.toggle('over',e>=300)},1000)}
+  app.querySelectorAll('.ch').forEach(b=>b.onclick=()=>{if(window._qt){clearInterval(window._qt);window._qt=null}
    const k=+b.dataset.k,ok=opts[k].ok;st.res[st.i]=ok;if(ok){burst(b);floatXP(b,10)}
    app.querySelectorAll('.ch').forEach((x,j)=>{x.disabled=true;if(opts[j].ok)x.classList.add('ok');else if(j===k)x.classList.add('ng')});
    if(ok){P.wrong=P.wrong.filter(x=>x!==q.id);P.okq=P.okq||{};P.okq[q.id]=1}else if(!P.wrong.includes(q.id))P.wrong.push(q.id);save();
@@ -3723,11 +3728,12 @@ function runQuiz(qs,{title,small,lessonId,back}){
   const wrongN=qs.length-sc;
   if(sc===qs.length)setTimeout(confetti,150);
   app.innerHTML=topbar(small,title,back)+'<div class="wrap"><div class="result">'+mascot(sc===qs.length?'happy':sc>=qs.length*0.6?'normal':'sad','bob')+'<div class="rlabel">結果</div><div class="big">'+sc+' / '+qs.length+'</div><p>'+msg+'</p></div>'+
-   '<div class="rlist">'+qs.map((q,k)=>'<div class="ri '+(st.res[k]?'ok':'ng')+'"><span class="mk">'+(st.res[k]?'○':'✕')+'</span><span class="rq">'+esc(q.q.split('\n')[0])+'</span>'+(st.res[k]?'':'<span class="ra">正解：'+esc(q.c[0])+'</span>')+'</div>').join('')+'</div>'+
+   '<div class="rlist">'+qs.map((q,k)=>'<div class="ri '+(st.res[k]?'ok':'ng')+'"><span class="mk">'+(st.res[k]?'○':'✕')+'</span><span class="rq">'+esc(q.q.split('\n')[0])+(q.code?'<small class="rcode">'+esc(codeHint(q.code))+'</small>':'')+'</span>'+(st.res[k]?'':'<span class="ra">正解：'+esc(q.c[0])+'</span>')+'</div>').join('')+'</div>'+
    (wrongN?'<p class="rnote">間違えた '+wrongN+'問は「復習」に入りました。<button class="glink" onclick="go(\'review\')">今すぐ復習する</button></p>':'')+'</div>';
   let b='';
   if(lessonId&&LESSONS[lessonId].run)b+='<button class="cb" style="flex:1" onclick="go(\''+lessonId+'\')">レッスンを見直す</button>';
   if(nextId)b+='<button class="cb main nxt" onclick="go(\''+nextId+'\')"><small>次のレッスン</small>'+esc(LESSONS[nextId].title)+'</button>';
+  else if(back==='practice'){b+='<button class="cb" style="flex:1" onclick="go(\'practice\')">単元を選ぶ</button><button class="cb main" style="flex:1" onclick="route()">もう10問</button>'}
   else b+='<button class="cb main" onclick="go(\'home\')">ホームへ</button>';
   ctrl.innerHTML='<div class="ctrl"><div class="in">'+b+'</div></div>';
  }
@@ -3784,6 +3790,11 @@ function viewKiroku(){
  let strip='';const d=new Date();d.setDate(d.getDate()-13);
  for(let i=0;i<14;i++){const k=dkey(d);const on=P.days[k];strip+='<div class="dd'+(on?' on':'')+(i===13?' today':'')+'"><i></i><span>'+(d.getMonth()+1)+'/'+d.getDate()+'</span></div>';d.setDate(d.getDate()+1)}
  h+='<div class="card"><div class="vlabel">この2週間</div><div class="strip">'+strip+'</div></div>';
+ // unit accuracy
+ {const ok=P.okq||{},wr=new Set(P.wrong);const rows=[1,2,3,4].map(u=>{const qs=Object.values(BANK).filter(q=>q.u===u&&q.cat!=='intro');const c=qs.filter(q=>ok[q.id]).length,w=qs.filter(q=>wr.has(q.id)).length;return {u,n:qs.length,c,w}});
+  const tried=rows.filter(r=>r.c+r.w>0);const weak=tried.length?tried.slice().sort((a,b)=>(b.w/(b.c+b.w))-(a.w/(a.c+a.w))||a.c/a.n-b.c/b.n)[0]:null;
+  h+='<div class="card"><div class="vlabel">単元ごとの到達度</div><div class="lsc">'+rows.map(r=>'<button onclick="go(\'practice-'+r.u+'\')"><span>'+UTITLE[r.u]+(r.w?' <small class="muted">復習待ち '+r.w+'</small>':'')+'</span><i><em style="width:'+(r.c/r.n*100)+'%;background:'+UCOLOR[r.u]+'"></em></i><b>'+r.c+'/'+r.n+'</b></button>').join('')+'</div>'+
+  (weak&&weak.w?'<p class="small" style="margin:10px 0 0">いちばん間違いが多いのは<b>「'+UTITLE[weak.u]+'」</b>。<button class="glink" onclick="go(\'practice-'+weak.u+'\')">この単元を10問解く</button></p>':'<p class="small muted" style="margin:10px 0 0">「問題演習」で正解した問題がここに貯まります。</p>')+'</div>'}
  // lesson scores
  h+='<div class="card"><div class="vlabel">レッスンごとの最高点</div><div class="lsc">'+ORDER.map(id=>{const l=LESSONS[id],b=P.best[id],n=l.quiz.length;const pct=b==null?0:b/n*100;
   return '<button onclick="go(\''+id+'\')"><span>'+esc(l.title)+'</span><i><em style="width:'+pct+'%;background:'+(b==null?'var(--line)':pct===100?'var(--ok)':'var(--amb)')+'"></em></i><b>'+(b==null?'—':b+'/'+n)+'</b></button>'}).join('')+'</div></div>';
