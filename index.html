@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="googlebot" content="noindex, nofollow">
-<meta name="description" content="擬似言語のプログラムが1行ずつ動く図で、トレースのやり方が身につく無料の学習アプリ。図解ずかん74枚・用語辞典169語・解き方ガイド・模擬試験つき。登録不要・スマホ対応。">
+<meta name="description" content="擬似言語のプログラムが1行ずつ動く図で、トレースのやり方が身につく無料の学習アプリ。問題163問(手順つき解説)・図解ずかん76枚・用語辞典175語・模擬試験つき。登録不要・スマホ対応。">
 <meta name="theme-color" content="#2b59c3">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="科目B ゼロから">
 <meta property="og:title" content="科目B、ゼロから。｜基本情報技術者試験 科目B対策アプリ">
-<meta property="og:description" content="擬似言語のプログラムが1行ずつ動く図で、トレースのやり方が身につく無料の学習アプリ。図解ずかん74枚・用語辞典169語・解き方ガイド・模擬試験つき。登録不要・スマホ対応。">
+<meta property="og:description" content="擬似言語のプログラムが1行ずつ動く図で、トレースのやり方が身につく無料の学習アプリ。問題163問(手順つき解説)・図解ずかん76枚・用語辞典175語・模擬試験つき。登録不要・スマホ対応。">
 <meta property="og:url" content="https://planet0527.github.io/p-7792622002/">
 <meta property="og:image" content="https://planet0527.github.io/p-7792622002/og.png">
 <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="科目B、ゼロから。｜基本情報技術者試験 科目B対策アプリ">
-<meta name="twitter:description" content="擬似言語のプログラムが1行ずつ動く図で、トレースのやり方が身につく無料の学習アプリ。図解ずかん74枚・用語辞典169語・解き方ガイド・模擬試験つき。登録不要・スマホ対応。">
+<meta name="twitter:description" content="擬似言語のプログラムが1行ずつ動く図で、トレースのやり方が身につく無料の学習アプリ。問題163問(手順つき解説)・図解ずかん76枚・用語辞典175語・模擬試験つき。登録不要・スマホ対応。">
 <meta name="twitter:image" content="https://planet0527.github.io/p-7792622002/og.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="科目B">
@@ -710,6 +710,25 @@ h1,h2,h3,.top .tt b,.result .big,.ks b,.fact b,.zc h3,.sh,.zh,.guide h2,.stat .v
 .unitbox[open]>summary{margin-bottom:8px}
 .unitbox .ubar{grid-column:2}
 .stat .k{font-size:11px}
+
+.xpt{margin:10px 0;padding:10px 12px;border-radius:12px;background:#fff;border:1.5px solid var(--acc);font-weight:700;line-height:1.6}
+.xpt b,.xtrap b{display:inline-block;font-size:11.5px;color:#fff;background:var(--acc);border-radius:6px;padding:1px 7px;margin-right:8px;vertical-align:1px}
+.xsteps{margin:10px 0;padding:10px 12px 12px;border-radius:12px;background:#fff;border:1.5px dashed var(--line)}
+.xsl{font-size:12px;font-weight:800;color:var(--mute);margin-bottom:4px}
+.xsteps ol{margin:0;padding-left:1.4em;line-height:1.7}.xsteps li{margin:4px 0}.xsteps li.hid{display:none}
+.xsteps li.pop{animation:xpop .35s ease}@keyframes xpop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.xnext{margin-top:8px;width:100%;padding:10px;border-radius:10px;border:2px solid var(--acc);background:var(--accSoft);color:var(--acc);font-weight:800;font-size:14px;cursor:pointer}
+.xsum{margin:8px 0 0;color:var(--mute)}
+.xtrap{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:#fff6db;border:1.5px solid #e9b949;line-height:1.6}
+.xtrap b{background:#c98a00}
+.pintro{display:flex;gap:10px;align-items:center;margin:6px 0 14px}.pintro p{margin:0;font-size:14px;line-height:1.6}
+.pgrid{display:grid;gap:12px;margin-bottom:12px}
+.pcard{background:var(--card);border:2px solid var(--line);border-left:6px solid var(--c);border-radius:16px;padding:12px 14px}
+.pcard .ph{display:flex;align-items:center;gap:8px;margin-bottom:8px}.pcard .uic{background:var(--c);color:#fff;border-radius:8px;padding:2px 8px;font-size:12px;font-weight:800}
+.pcard .ubar{height:8px;border-radius:9px;background:var(--line);overflow:hidden}.pcard .ubar i{display:block;height:100%;background:var(--c)}
+.pcard small{color:var(--mute)}.pbtn{display:flex;gap:8px;margin-top:10px}.pbtn .cb{flex:1}
+@media (prefers-reduced-motion:reduce){.xsteps li.pop{animation:none}}
+.qbar{flex:0 0 40%;height:8px;border-radius:9px;background:var(--line);overflow:hidden;align-self:center}.qbar i{display:block;height:100%;background:var(--uc,var(--acc))}
 .top .in{padding-top:calc(10px + env(safe-area-inset-top))}
 .wrap{padding-left:calc(16px + env(safe-area-inset-left));padding-right:calc(16px + env(safe-area-inset-right))}
 </style>
@@ -723,7 +742,7 @@ const app=document.getElementById('app'), ctrl=document.getElementById('ctrl');
 const L=s=>s.replace(/^\n/,'').replace(/\n\s*$/,'').split('\n');
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 const KANA=['ア','イ','ウ','エ','オ'];
-const blankP=()=>({done:{},best:{},wrong:[],seen:false,hist:[],days:{},updated:0});
+const blankP=()=>({okq:{},done:{},best:{},wrong:[],seen:false,hist:[],days:{},updated:0});
 let P=blankP();let STORE_OK=true;
 try{const s=localStorage.getItem('feb-zero-v1');if(s)P=Object.assign(blankP(),JSON.parse(s));localStorage.setItem('feb-zero-test','1');localStorage.removeItem('feb-zero-test');}catch(e){STORE_OK=false}
 function save(){P.updated=Date.now();try{localStorage.setItem('feb-zero-v1',JSON.stringify(P));STORE_OK=true}catch(e){STORE_OK=false}}
@@ -2145,12 +2164,184 @@ endwhile`,c:['リストの要素の個数','最後の要素の値','要素の値
  {q:'本文 "ABABC" の中からパターン "ABC" を力まかせ法で探す。パターンが一致する開始位置(1から数える)は？',c:['3','1','2','4'],e:'1文字目から：A,B は一致、3文字目 A と C が不一致。2文字目から：B と A が不一致。3文字目から：A,B,C がすべて一致 → 開始位置 3。'}
 ];
 
+/* ---------- 追加問題(科目Aと同じ「ポイント → 手順 → よくあるミス」形式) ---------- */
+const QX=[
+/* ===== 擬似言語(u:1) ===== */
+{id:'x-p1',u:1,q:'実行後の x の値は？',code:`整数型: x ← 7
+整数型: y ← 3
+x ← x mod y + x ÷ y の商`,c:['3','2','4','1'],p:'mod と「÷ の商」は + より先に計算する。',steps:['7 mod 3 = 1(7 = 3×2 + 1 の余り)','7 ÷ 3 の商 = 2','足し算は最後：1 + 2 = 3'],trap:'左から順に「7 mod 3 + 7」を先に計算してしまうミス。× ÷ mod は + − より優先順位が高い。',e:'mod と ÷ を先に計算し、最後に足す。'},
+{id:'x-p2',u:1,q:'実行後の c の値は？',code:`整数型: n ← 100
+整数型: c ← 0
+while (n > 1)
+  n ← n ÷ 2 の商
+  c ← c + 1
+endwhile`,c:['6','7','5','50'],p:'n が 1 になるまで半分にし続けた回数を数えている。',steps:['n の変化を書く：100 → 50 → 25 → 12 → 6 → 3 → 1','25 ÷ 2 の商は 12、3 ÷ 2 の商は 1(切り捨て)','矢印の数＝ループの回数＝6'],trap:'25 → 12.5 と小数で考えるミス。「の商」は切り捨て。',e:'半分にするたびに c が増える。1 になったら条件 n > 1 が偽で終わる。'},
+{id:'x-p3',u:1,q:'実行後の s の値は？',code:`整数型: s ← 0
+for (i を 10 から 1 まで 3 ずつ減らす)
+  s ← s + i
+endfor`,c:['22','21','55','18'],p:'i は 10, 7, 4, 1 と変化する。',steps:['i の値を並べる：10 → 7 → 4 → 1(次の −2 は 1 未満なので終了)','合計：10 + 7 + 4 + 1 = 22'],trap:'1 を入れ忘れる、または −2 まで足してしまうミス。終了値 1 は含む。',e:'3 ずつ減らしながら足す。'},
+{id:'x-p4',u:1,q:'a = 4, b = 9, c = 6 のとき、実行後の m は？',code:`if (a > b)
+  if (a > c)
+    m ← a
+  else
+    m ← c
+  endif
+else
+  if (b > c)
+    m ← b
+  else
+    m ← c
+  endif
+endif`,c:['9','6','4','未定義'],p:'入れ子の if は、外側の条件から順に1つずつ判定する。',steps:['外側：4 > 9 は偽 → else へ','内側：9 > 6 は真 → m ← b','m = 9。このプログラムは3つの最大値を求めている'],trap:'外側の if の中(a > c)まで判定してしまうミス。偽なら else 側しか見ない。',e:'外側が偽なので else 側の if だけを判定する。'},
+{id:'x-p5',u:1,q:'実行後の配列 a は？',code:`整数型の配列: a ← {1, 2, 3, 4, 5}
+整数型: t ← a[1]
+for (i を 1 から 4 まで 1 ずつ増やす)
+  a[i] ← a[i + 1]
+endfor
+a[5] ← t`,c:['{2, 3, 4, 5, 1}','{5, 1, 2, 3, 4}','{2, 3, 4, 5, 5}','{1, 1, 1, 1, 1}'],p:'先頭を t に退避して、全体を1つ左へずらし、最後に t を末尾へ置く(左回転)。',steps:['t ← 1(先頭を退避)','ずらした後：{2, 3, 4, 5, 5}(末尾は上書き前の 5 のまま)','a[5] ← t で {2, 3, 4, 5, 1}'],trap:'最後の a[5] ← t を忘れて {2, 3, 4, 5, 5} を選ぶミス。',e:'配列を左に1つ回転させる処理。'},
+{id:'x-p6',u:1,q:'a ← {1, 2, 3, 4, 5} のとき、実行後の配列 a は？',code:`for (i を 4 から 1 まで 1 ずつ減らす)
+  a[i + 1] ← a[i]
+endfor`,c:['{1, 1, 2, 3, 4}','{1, 1, 1, 1, 1}','{2, 3, 4, 5, 5}','{5, 1, 2, 3, 4}'],p:'右へずらすときは、後ろから順に動かすと値が消えない。',steps:['i = 4：a[5] ← 4','i = 3：a[4] ← 3、i = 2：a[3] ← 2、i = 1：a[2] ← 1','a[1] はそのまま 1 → {1, 1, 2, 3, 4}'],trap:'前から(i = 1 から)ずらすと、同じ値がコピーされ続けて {1, 1, 1, 1, 1} になる。向きが大事。',e:'後ろから順に1つ右へずらしている。挿入ソートの「ずらす」と同じ考え方。'},
+{id:'x-p7',u:1,q:'f(f(3)) を実行した後の、大域変数 cnt と戻り値の組合せは？(cnt は最初 0)',code:`大域: 整数型: cnt ← 0
+○整数型: f(整数型: x)
+  cnt ← cnt + 1
+  return x × 2`,c:['cnt = 2、戻り値 12','cnt = 1、戻り値 12','cnt = 2、戻り値 6','cnt = 1、戻り値 6'],p:'内側の f(3) を先に計算し、その結果でもう一度 f を呼ぶ。大域変数は呼ぶたびに増える。',steps:['内側：f(3) → cnt = 1、6 を返す','外側：f(6) → cnt = 2、12 を返す'],trap:'f(f(3)) を「1回の呼び出し」と数えるミス。f は2回呼ばれている。',e:'関数は2回呼ばれ、cnt は 2、最終的な戻り値は 12。'},
+{id:'x-p8',u:1,q:'x = 3、y = 0 のとき、次の式の値は？\nx > 2 or y > 0 and x < 2',c:['真','偽'],p:'and は or より先に計算する。',steps:['and を先に：y > 0(偽) and x < 2(偽) → 偽','or：x > 2(真) or 偽 → 真'],trap:'左から順に (x > 2 or y > 0) を先に計算すると、たまたま同じでも考え方を誤る。必ず and が先。',e:'and が先なので「x > 2 or (y > 0 and x < 2)」と同じ。'},
+{id:'x-p9',u:1,q:'実行後の k の値は？',code:`整数型: k ← 5
+do
+  k ← k + 1
+while (k < 5)`,c:['6','5','未定義','無限ループで終わらない'],p:'do 〜 while は最初の1回は必ず実行し、そのあと条件を見る。',steps:['まず中身を実行：k ← 6','条件 6 < 5 は偽 → 終了'],trap:'while と同じく最初に条件を見て「1回も実行しない(5のまま)」と考えるミス。',e:'後判定なので最低1回は実行される。'},
+{id:'x-p10',u:1,q:'実行後の s の値は？',code:`整数型の二次元配列: m ← {{1, 2, 3}, {4, 5, 6}, {7, 8, 10}}
+整数型: s ← 0
+for (i を 1 から 3 まで 1 ずつ増やす)
+  s ← s + m[i, 4 − i]
+endfor`,c:['15','16','12','18'],p:'m[i, 4 − i] は右上から左下への斜め(反対の対角線)。',steps:['i = 1：m[1, 3] = 3','i = 2：m[2, 2] = 5','i = 3：m[3, 1] = 7','3 + 5 + 7 = 15'],trap:'左上から右下(m[i, i])と取り違えると 1 + 5 + 10 = 16 になる。',e:'4 − i で列番号が 3, 2, 1 と減っていく。'},
+{id:'x-p11',u:1,q:'実行後の last の値は？',code:`整数型の配列: a ← {2, 7, 7, 3, 7, 1}
+整数型: last ← 0
+for (i を 1 から aの要素数 まで 1 ずつ増やす)
+  if (a[i] = 7)
+    last ← i
+  endif
+endfor`,c:['5','2','3','7'],p:'見つかるたびに上書きするので、最後に見つかった位置が残る。',steps:['7 があるのは 2, 3, 5 番目','そのたびに last ← 2 → 3 → 5','ループは最後まで回るので last = 5'],trap:'最初に見つけた 2 で止まると考えるミス。return や break が無いので最後まで回る。',e:'「最後に現れる位置」を求めるプログラム。'},
+{id:'x-p12',u:1,q:'f({3, −1, 4, −5}) の戻り値は？',code:`○整数型: f(整数型の配列: a)
+  整数型: i
+  for (i を 1 から aの要素数 まで 1 ずつ増やす)
+    if (a[i] < 0)
+      return i
+    endif
+  endfor
+  return 0`,c:['2','4','0','−1'],p:'return した瞬間に関数は終わる。',steps:['i = 1：3 < 0 は偽','i = 2：−1 < 0 は真 → return 2(ここで終了)'],trap:'4 番目の −5 まで見てしまうミス。最初に見つかった時点で終わる。',e:'最初の負の数の位置を返す関数。'},
+{id:'x-p13',u:1,q:'実行後の p の値は？',code:`整数型: p ← 1
+for (i を 1 から 5 まで 1 ずつ増やす)
+  if (i mod 2 = 1)
+    p ← p × i
+  endif
+endfor`,c:['15','120','9','8'],p:'i mod 2 = 1 は「i が奇数」のとき。',steps:['奇数は 1, 3, 5','p = 1 × 1 × 3 × 5 = 15'],trap:'掛け算の初期値を 0 にすると常に 0。このプログラムは 1 から始めている点も確認。',e:'奇数だけを掛け合わせている。'},
+{id:'x-p14',u:1,q:'実行後の s の値は？',code:`整数型の配列: a ← {10, 20, 30, 40}
+整数型: s ← 0
+for (i を 1 から 6 まで 1 ずつ増やす)
+  s ← s + a[(i mod 4) + 1]
+endfor`,c:['150','210','100','170'],p:'(i mod 4) + 1 は 2, 3, 4, 1, 2, 3 … と循環する番号。',steps:['i = 1〜6 の番号：2, 3, 4, 1, 2, 3','値：20 + 30 + 40 + 10 + 20 + 30','合計 150'],trap:'i mod 4 を番号だと思って +1 を忘れると、0番目(存在しない)を参照してしまう。',e:'(i mod N) + 1 は 1〜N を循環させる定番の書き方。'},
+{id:'x-p15',u:1,q:'実行後の i の値は？',code:`整数型の配列: a ← {4, 8, 15, 16, 23}
+整数型: i ← 1
+while (i ≤ aの要素数 and a[i] mod 2 = 0)
+  i ← i + 1
+endwhile`,c:['3','2','4','6'],p:'偶数が続く間だけ進む。最初の奇数の位置で止まる。',steps:['a[1] = 4 偶数 → i = 2','a[2] = 8 偶数 → i = 3','a[3] = 15 奇数 → 条件が偽で終了。i = 3'],trap:'止まったあと i を1つ戻して考えるミス。i は「条件が偽になった位置」のまま。',e:'最初に奇数が現れる位置を求めている。'},
+{id:'x-p16',u:1,q:'f(4) を実行したとき、関数 f は全部で何回呼ばれる？(最初の f(4) も含む)',code:`○整数型: f(整数型: n)
+  if (n ≤ 1)
+    return 1
+  endif
+  return f(n − 1) + f(n − 2)`,c:['9回','5回','8回','4回'],p:'呼び出しを木の形に書くと数えやすい。',steps:['f(4) → f(3) と f(2)','f(3) → f(2) と f(1)、f(2) → f(1) と f(0)','回数：f(0), f(1) は1回、f(2) は 1+1+1 = 3回、f(3) は 1+3+1 = 5回、f(4) は 1+5+3 = 9回'],trap:'戻り値(f(4) = 5)と呼び出し回数を混同するミス。',e:'同じ f(2) を何度も計算するので回数が増える。'},
+/* ===== アルゴリズム(u:2) ===== */
+{id:'x-a1',u:2,q:'a = {3, 1, 2} にバブルソート(レッスンと同じプログラム)を実行したとき、交換は何回起こる？',c:['2回','3回','1回','0回'],p:'交換は「隣どうしが逆順」のときだけ起こる。',steps:['i = 3：3 > 1 交換 → {1, 3, 2}、3 > 2 交換 → {1, 2, 3}','i = 2：1 > 2 は偽 → 交換なし','合計 2 回'],trap:'比較回数(3回)と交換回数を混同するミス。',e:'比較は3回、そのうち交換は2回。'},
+{id:'x-a2',u:2,q:'a = {4, 3, 2, 1} に選択ソート(レッスンと同じプログラム)を実行したとき、交換処理(tmp を使う3行)は何回実行される？',c:['3回','2回','4回','6回'],p:'選択ソートは外側ループ1回につき交換処理を1回、必ず実行する。',steps:['外側ループは i = 1, 2, 3 の3回','最小値が自分自身の位置でも、プログラム上は交換処理が実行される','よって 3 回'],trap:'「実際に値が入れ替わった回数」(2回)と取り違えるミス。問われているのは処理の実行回数。',e:'要素数 − 1 回。'},
+{id:'x-a3',u:2,q:'a = {5, 4, 3, 2, 1} に挿入ソートを実行したとき、「a[j + 1] ← a[j]」(ずらす処理)は何回実行される？',c:['10回','4回','15回','5回'],p:'逆順に並んでいるときは、毎回すべての整列済み要素をずらす(最悪の場合)。',steps:['i = 2：1回、i = 3：2回、i = 4：3回、i = 5：4回','1 + 2 + 3 + 4 = 10'],trap:'外側ループの回数(4回)と答えるミス。内側で何回ずらすかを足す。',e:'逆順の配列は挿入ソートの最悪ケース。'},
+{id:'x-a4',u:2,q:'要素数 15 の整列済み配列を二分探索するとき、while の繰返しは最大何回？',c:['4回','3回','15回','8回'],p:'1回ごとに範囲がほぼ半分になる。',steps:['15 → 7 → 3 → 1 と残りが減る','4回目で範囲は1個になり、そこで必ず決着する'],trap:'15 ÷ 2 = 7.5 を何回も割って小数で考えるミス。2⁴ = 16 ≥ 15 と覚えると速い。',e:'要素数 n のとき最大 約 log₂n 回。'},
+{id:'x-a5',u:2,q:'a = {1, 3, 5, 7, 9, 11, 13} から 6 を二分探索(レッスンと同じプログラム)で探す。while の繰返しは何回で終わる？',c:['3回','2回','4回','7回'],p:'見つからない場合は、low が high を追い越したときに終わる。',steps:['1回目：mid = 4、a[4] = 7 > 6 → high = 3','2回目：mid = 2、a[2] = 3 < 6 → low = 3','3回目：mid = 3、a[3] = 5 < 6 → low = 4','low(4) > high(3) で終了 → −1 を返す'],trap:'「見つからない＝全部調べる(7回)」と考えるミス。',e:'見つからなくても、二分探索なら少ない回数で終わる。'},
+{id:'x-a6',u:2,q:'a = {2, 4, 4, 4, 6, 8}(1番から数える)のとき、lowerBound(a, 5) の値は？',c:['5','4','6','−1'],p:'lowerBound は「x 以上」が最初に現れる位置。',steps:['5 以上の値は 6 と 8','最初の 6 は 5 番目 → 5'],trap:'5 が無いから −1、と考えるミス。lowerBound は「入れるならここ」の位置を返す。',e:'x が無くても位置を返す。'},
+{id:'x-a7',u:2,q:'a = {2, 4, 4, 4, 6, 8} の中にある 4 の個数を、upperBound(a, 4) − lowerBound(a, 4) で求めた。値は？',c:['3','2','4','1'],p:'upperBound は「4 より大きい」最初、lowerBound は「4 以上」の最初。',steps:['lowerBound(a, 4) = 2','upperBound(a, 4) = 5(6 の位置)','5 − 2 = 3'],trap:'upperBound を「最後の 4 の位置(4)」と考えると 2 になる。「その次」の位置。',e:'差が個数になる。'},
+{id:'x-a8',u:2,q:'a = {1, 2, 3}、b = {4, 5, 6} を併合(マージ)するとき、「a[i] ≤ b[j]」の比較は何回行われる？',c:['3回','5回','6回','2回'],p:'片方を使い切った時点で比較は終わり、残りはそのまま追加する。',steps:['1 と 4、2 と 4、3 と 4 を比べる(3回)','a を使い切ったのでループを抜ける','b の残り {4, 5, 6} はそのまま追加'],trap:'最大回数の m + n − 1 = 5 回と答えるミス。データによって回数は変わる。',e:'すでに分かれて並んでいると比較は少ない。'},
+{id:'x-a9',u:2,q:'f(1234) の戻り値は？',code:`○整数型: f(整数型: n)
+  if (n < 10)
+    return n
+  endif
+  return f(n ÷ 10 の商) + (n mod 10)`,c:['10','4','1234','24'],p:'n mod 10 で一の位、n ÷ 10 の商 で一の位を消す。再帰で各桁を足している。',steps:['f(1234) = f(123) + 4','f(123) = f(12) + 3、f(12) = f(1) + 2、f(1) = 1','1 + 2 + 3 + 4 = 10'],trap:'mod 10 と ÷ 10 の商を逆にするミス。',e:'各桁の和を求める再帰関数。'},
+{id:'x-a10',u:2,q:'a = 21、b = 13 でユークリッドの互除法を実行した。while の繰返し回数は？',code:`while (b ≠ 0)
+  r ← a mod b
+  a ← b
+  b ← r
+endwhile
+return a`,c:['6回','5回','7回','1回'],p:'(a, b) が (b, a mod b) に変わっていく。',steps:['(21,13) → (13,8) → (8,5) → (5,3) → (3,2) → (2,1) → (1,0)','矢印の数が繰返し回数 = 6','最大公約数は 1'],trap:'(1, 0) になったあとにもう1回数えるミス。b = 0 で条件が偽になり終わる。',e:'フィボナッチ数どうしは互除法の回数が多くなる。'},
+{id:'x-a11',u:2,q:'isPrime(91) を実行したとき、「n mod k = 0」の判定は何回行われる？',code:`○論理型: isPrime(整数型: n)
+  整数型: k
+  for (k を 2 から n − 1 まで 1 ずつ増やす)
+    if (n mod k = 0)
+      return false
+    endif
+  endfor
+  return true`,c:['6回','7回','90回','1回'],p:'割り切れた時点で return して終わる。',steps:['91 = 7 × 13','k = 2, 3, 4, 5, 6 は割り切れない','k = 7 で割り切れて return false。判定は k = 2〜7 の 6 回'],trap:'91 を素数だと思い込んで最後まで回すミス。',e:'91 は 7 で割り切れる。'},
+{id:'x-a12',u:2,q:'次の二重ループで、比較(c ← c + 1)は何回実行される？(n = 6)',code:`for (i を 1 から n − 1 まで 1 ずつ増やす)
+  for (j を i + 1 から n まで 1 ずつ増やす)
+    c ← c + 1
+  endfor
+endfor`,c:['15回','36回','30回','6回'],p:'i より後ろの j とだけ組む＝全ペアの数。',steps:['i = 1：5回、i = 2：4回、… i = 5：1回','5 + 4 + 3 + 2 + 1 = 15','公式：n(n − 1) ÷ 2 = 6 × 5 ÷ 2 = 15'],trap:'n × n = 36 と考えるミス。内側は i + 1 から始まる。',e:'ペアを重複なく数える二重ループ。'},
+{id:'x-a13',u:2,q:'丸太 h = {8, 5} を同じ長さで切って 3 本以上取りたい。答えで二分探索をしたとき、最大の長さは？',c:['4','5','3','2'],p:'check(l)：h[i] ÷ l の商 の合計が 3 以上なら OK。',steps:['長さ 4：8÷4 = 2、5÷4 = 1 → 3本 OK','長さ 5：8÷5 = 1、5÷5 = 1 → 2本 NG','OK の最大は 4'],trap:'NG になった最初の値(5)を答えるミス。答えは lo 側。',e:'長くするほど本数は減る(単調性)ので二分探索できる。'},
+{id:'x-a14',u:2,q:'本文 "ABABAB" の中にパターン "AB" が現れる回数を、力まかせ法ですべて数えた。何回？',c:['3回','2回','5回','6回'],p:'開始位置を 1 から 5(= 6 − 2 + 1)までずらして調べる。',steps:['1 文字目から：AB 一致','3 文字目から：AB 一致','5 文字目から：AB 一致(2, 4 文字目からは B で始まるので不一致)'],trap:'開始位置の最後を 6 まで調べようとするミス。パターンがはみ出す。',e:'一致は 1, 3, 5 文字目から始まる3回。'},
+{id:'x-a15',u:2,q:'最大値の位置を求めるプログラムで、比較を「a[i] ≥ a[m]」にした。a = {3, 9, 2, 9} のとき m の最終値は？',code:`整数型: m ← 1
+for (i を 2 から aの要素数 まで 1 ずつ増やす)
+  if (a[i] ≥ a[m])
+    m ← i
+  endif
+endfor`,c:['4','2','9','1'],p:'≥ にすると、同じ値のときも更新される。',steps:['i = 2：9 ≥ 3 → m = 2','i = 3：2 ≥ 9 は偽','i = 4：9 ≥ 9 は真 → m = 4'],trap:'> と ≥ の違いを見落とすミス。> なら最初の 9(位置 2)のまま。',e:'≥ は「最後の最大値の位置」、> は「最初の最大値の位置」になる。'},
+{id:'x-a16',u:2,q:'a = {2, 4, 2, 1, 2}(値は 1〜4)の各値の個数を数えた。実行後の cnt は？',code:`整数型の配列: cnt ← {0, 0, 0, 0}
+for (i を 1 から aの要素数 まで 1 ずつ増やす)
+  cnt[a[i]] ← cnt[a[i]] + 1
+endfor`,c:['{1, 3, 0, 1}','{3, 1, 0, 1}','{0, 3, 0, 1}','{1, 2, 1, 1}'],p:'値そのものを番号にして、その箱を1増やす。',steps:['2 → cnt[2]++、4 → cnt[4]++、2 → cnt[2]++、1 → cnt[1]++、2 → cnt[2]++','cnt[1] = 1、cnt[2] = 3、cnt[3] = 0、cnt[4] = 1'],trap:'cnt[i](位置)を増やしてしまうミス。増やすのは cnt[a[i]](値の箱)。',e:'度数(個数)を数える定番の書き方。計数ソートの土台。'},
+{id:'x-a17',u:2,q:'次のグラフを A から深さ優先探索した。隣の頂点はアルファベット順に調べる。訪問順は？\n辺：A–B、A–C、B–D、C–D、D–E',c:['A → B → D → C → E','A → B → C → D → E','A → C → D → B → E','A → B → D → E → C'],p:'深さ優先は、行けるところまで奥へ進んでから戻る。',steps:['A → B(A の隣で最初)','B → D(B の隣で未訪問)','D の隣は B, C, E：C へ進む','C の隣はすべて訪問済み → D に戻り、残りの E へ'],trap:'幅優先(A → B → C → D → E)と取り違えるミス。',e:'深さ優先はスタック(または再帰)で動く。'},
+/* ===== データ構造(u:3) ===== */
+{id:'x-d1',u:3,q:'逆ポーランド記法の式「3 4 + 2 ×」を、スタックを使って計算した。結果は？',c:['14','11','10','24'],p:'数は push、演算子が来たら2つ pop して計算し、結果を push。',steps:['3, 4 を push','+ ：4 と 3 を取り出して 3 + 4 = 7 を push','2 を push','× ：2 と 7 を取り出して 7 × 2 = 14'],trap:'左から順に「3 + 4 × 2 = 11」と通常の式として計算するミス。',e:'後置記法はかっこが要らない。(3 + 4) × 2 と同じ。'},
+{id:'x-d2',u:3,q:'中置記法の式「(A + B) × C」を逆ポーランド記法(後置記法)にしたものは？',c:['A B + C ×','A B C + ×','A + B C ×','× + A B C'],p:'演算子を、計算する2つの項の「後ろ」に置く。',steps:['かっこの中が先：A + B → A B +','それに C を掛ける：(A B +) C ×'],trap:'A B C + × は A × (B + C) の意味になる。',e:'後置記法はスタックで左から計算できる。'},
+{id:'x-d3',u:3,q:'要素数4の配列による環状キュー。最初 tail = 1(次に入れる位置)で、入れるたびに tail ← (tail mod 4) + 1 とする。4個入れ、2個取り出し、さらに2個入れた後の tail は？',c:['3','1','7','5'],p:'取り出し(dequeue)は head が動くだけで、tail は変わらない。',steps:['4個入れる：tail = 2 → 3 → 4 → 1(4 の次は 1 に戻る)','2個取り出す：tail はそのまま 1','2個入れる：位置 1, 2 に入れて tail = 3'],trap:'取り出しのたびに tail を戻してしまうミス。',e:'環状キューは (tail mod N) + 1 で先頭に戻る。'},
+{id:'x-d4',u:3,q:'head = 3、val = {"A", "B", "C", "D"}、next = {0, 1, 4, 2} の連結リスト(0 は終わり)を先頭からたどった順は？',c:['C → D → B → A','A → B → C → D','C → A → B → D','D → B → A → C'],p:'配列の並び順ではなく、next の番号をたどる。',steps:['3 番目(C)から：next[3] = 4','4 番目(D)：next[4] = 2','2 番目(B)：next[2] = 1','1 番目(A)：next[1] = 0 で終わり'],trap:'val を前から読んで A → B → C → D と答えるミス。',e:'next をたどった順番がリストの順番。'},
+{id:'x-d5',u:3,q:'上と同じリスト(C → D → B → A、head = 3、next = {0, 1, 4, 2})から B(要素番号2)を削除する。どの代入をすればよい？',c:['next[4] ← next[2]','next[2] ← 0','next[3] ← next[2]','next[4] ← 0'],p:'削除する要素の「1つ前」の next を、削除する要素の next に付け替える。',steps:['B の1つ前は D(要素番号4)：next[4] = 2 だから','B の次は A：next[2] = 1','next[4] ← next[2] で D の次が A になる'],trap:'next[4] ← 0 だとリストが D で終わり、A まで消えてしまう。',e:'削除は「1つ前」の付け替えだけで済む。'},
+{id:'x-d6',u:3,q:'50, 30, 70, 20, 40 の順に二分探索木へ挿入した。先行順(自分 → 左 → 右)でたどった順は？',c:['50 → 30 → 20 → 40 → 70','20 → 30 → 40 → 50 → 70','20 → 40 → 30 → 70 → 50','50 → 30 → 70 → 20 → 40'],p:'まず木の形を描いてから走査する。',steps:['根 50。30 は左、70 は右','20 は 30 の左、40 は 30 の右','先行順：50 → (左の部分木 30 → 20 → 40) → 70'],trap:'中間順(20 → 30 → 40 → 50 → 70)と取り違えるミス。',e:'中間順なら昇順、先行順は根から。'},
+{id:'x-d7',u:3,q:'空の二分探索木に 1, 2, 3, 4, 5 の順で挿入した。根を1段目と数えると、木は何段になる？',c:['5段','3段','2段','1段'],p:'整列済みの順に入れると、毎回右の子になり一直線に偏る。',steps:['1 が根','2 は 1 の右、3 は 2 の右、…','一直線に 5 段'],trap:'「5個なら3段」とバランスの取れた木を想像するミス。',e:'偏った木では探索が線形探索と同じくらい遅くなる。'},
+{id:'x-d8',u:3,q:'格納位置を (キー mod 10) + 1 で決め、衝突したら1つ隣を調べるハッシュ表に、23 → 43 → 13 の順に入れた。13 が入る要素番号は？',c:['6','4','5','7'],p:'3つとも計算上は同じ位置(4)になる。',steps:['23：(23 mod 10) + 1 = 4 → 4 番目へ','43：4 は使用中 → 5 番目へ','13：4, 5 は使用中 → 6 番目へ'],trap:'+1 を忘れて 3 から数えるミス。',e:'衝突が続くと探す回数が増える。'},
+{id:'x-d9',u:3,q:'空の優先度付きキュー(値が小さいほど優先)に 5, 1, 4, 2 の順で入れ、2回取り出した。取り出した順は？',c:['1 → 2','5 → 1','1 → 4','2 → 1'],p:'入れた順ではなく、優先度(値の小ささ)の順で出てくる。',steps:['中身：{5, 1, 4, 2}','1回目：最小の 1','2回目：残り {5, 4, 2} の最小の 2'],trap:'普通のキュー(先入れ先出し)と考えて 5 → 1 と答えるミス。',e:'ヒープで作ると速い。'},
+{id:'x-d10',u:3,q:'向きのないグラフの隣接行列が {{0, 1, 1, 0}, {1, 0, 0, 1}, {1, 0, 0, 1}, {0, 1, 1, 0}} のとき、辺は何本？',c:['4本','8本','2本','16本'],p:'向きのないグラフでは、1本の辺が行列に2回(i, j と j, i)現れる。',steps:['1 の個数を数える：2 + 2 + 2 + 2 = 8','2回ずつ数えているので 8 ÷ 2 = 4'],trap:'1 の個数(8)をそのまま答えるミス。',e:'対角線で対称な行列は無向グラフ。'},
+{id:'x-d10b',u:3,q:'最小ヒープを配列で表したとき、要素番号 9 の親の要素番号は？',c:['4','3','5','18'],p:'親は「i ÷ 2 の商」。',steps:['9 ÷ 2 = 4.5 → 商は 4'],trap:'子の番号(2i = 18)と取り違えるミス。',e:'4 の子は 8 と 9。'},
+/* ===== セキュリティ(u:4) ===== */
+{id:'x-s1',u:4,cat:'sec',q:'ランサムウェアに備えたバックアップの運用として、最も適切なものは？',c:['バックアップを複数世代、ネットワークから切り離した場所にも保管する','バックアップを常に業務用のファイルサーバの同じフォルダに保存する','最新の1世代だけを保存し、古いものはすぐ消す','バックアップは取らず、ウイルス対策ソフトだけで防ぐ'],p:'つながったままのバックアップは、一緒に暗号化されてしまう。',steps:['ランサムウェアはネットワーク上のファイルも暗号化する','切り離した場所(オフライン)にあれば被害を受けない','感染前の状態に戻すため、複数世代を残す'],trap:'「同じサーバに保存」は手軽だが、一緒に暗号化されるので×。',e:'オフライン保管と世代管理が基本。'},
+{id:'x-s2',u:4,cat:'sec',q:'DMARC の説明として、正しいものは？',c:['SPF や DKIM の認証に失敗したメールを、受信側がどう扱うかの方針を送信側が示す仕組み','メール本文を暗号化して、第三者に読まれないようにする仕組み','送信サーバの IP アドレスを DNS に登録しておく仕組み','メールにディジタル署名を付けて、改ざんを検知する仕組み'],p:'SPF＝IP で照合、DKIM＝署名で検証、DMARC＝失敗したときの方針。',steps:['選択肢の「IP アドレスを登録」は SPF','「ディジタル署名」は DKIM','「暗号化」は S/MIME など。残る「方針」が DMARC'],trap:'3つの名前がよく似ているので、キーワード(IP・署名・方針)で区別する。',e:'DMARC は「隔離する」「拒否する」などの扱いを示す。'},
+{id:'x-s3',u:4,cat:'sec',q:'クロスサイトスクリプティング(XSS)の対策として、最も適切なものは？',c:['Web ページに出力する文字列の特殊文字をエスケープする','SQL 文をプレースホルダで組み立てる','パスワードをハッシュ値で保存する','通信を VPN で暗号化する'],p:'XSS は「ページに埋め込まれたスクリプトが、閲覧者のブラウザで動く」攻撃。',steps:['問題は「出力した文字列がスクリプトとして解釈される」こと','< や > を &lt; &gt; に置き換えれば、ただの文字として表示される'],trap:'プレースホルダは SQL インジェクション対策。攻撃名と対策を1対1で覚える。',e:'出力時のエスケープ(サニタイジング)。'},
+{id:'x-s4',u:4,cat:'sec',q:'ファイル名を入力させて表示する Web アプリで、「../../」を含む入力により公開していないファイルを読まれた。この攻撃と対策の組合せは？',c:['ディレクトリトラバーサル：ファイル名に含まれるパスの文字を検証・除去する','SQL インジェクション：プレースホルダを使う','CSRF：トークンを照合する','XSS：出力をエスケープする'],p:'「../」はフォルダを1つさかのぼる記号。',steps:['../ で公開フォルダの外に出て、別のファイルを読む攻撃','対策は、入力されたファイル名にパスの記号を許さないこと(ファイル名を固定するのも有効)'],trap:'入力が原因の攻撃はどれも似ているので、「何を読まれた・何が実行された」で区別する。',e:'ディレクトリトラバーサルの典型例。'},
+{id:'x-s5',u:4,cat:'sec',q:'「システム管理部の者です。障害対応のため、あなたのパスワードを教えてください」という電話を受けた。適切な対応は？',c:['パスワードは伝えず、社内の既知の連絡先で管理部に確認する','相手の名前を聞いたうえで、パスワードを伝える','パスワードを伝えたあと、すぐに変更する','メールでなら安全なので、メールでパスワードを送る'],p:'管理者がパスワードを聞くことは、通常ない。',steps:['典型的なソーシャルエンジニアリング(なりすまし電話)','パスワードはどんな手段でも伝えない','本当かどうかは、自分が知っている正規の連絡先で確かめる'],trap:'「名前を聞けば安全」は×。名前も偽れる。',e:'人の心理のすきを突く手口。'},
+{id:'x-s6',u:4,cat:'sec',q:'IC カードで入退室を管理している部屋で、認証した人の後ろについて入る「共連れ」を防ぐ仕組みは？',c:['アンチパスバック','クリアデスク','シングルサインオン','ペネトレーションテスト'],p:'入室の記録がないと退室できないようにすれば、共連れで入った人は出られない。',steps:['共連れで入った人には入室記録がない','アンチパスバックは「入室記録が無いと退室できない」仕組み','だから共連れをしにくくなる'],trap:'クリアデスクは「机に書類を残さない」ルールで、入室とは関係ない。',e:'セキュリティゲート(1人ずつしか通れない扉)も有効。'},
+{id:'x-s7',u:4,cat:'sec',q:'従業員が退職したときのアカウントの扱いとして、最も適切なものは？',c:['退職日に速やかにアカウントを無効化(または削除)する','引き継ぎのため、後任者がそのアカウントを使い続ける','半年後の棚卸しのときにまとめて削除する','パスワードだけ変更して残しておく'],p:'使われないアカウントは、不正利用の入口になる。',steps:['退職者のアカウントは、本人や第三者に悪用されるおそれがある','速やかに無効化し、データの引き継ぎは別の手順で行う'],trap:'「後任者が使い続ける」はアカウント共有になり、誰が操作したか追えなくなる。',e:'最小権限と責任追跡性の考え方。'},
+{id:'x-s8',u:4,cat:'sec',q:'他のサービスから漏えいした ID とパスワードの組を使ってログインを試みる「パスワードリスト攻撃」への対策として、最も効果的なものは？',c:['多要素認証を導入する','パスワードの最低文字数を 6 文字にする','ログイン画面のデザインを変える','パスワードの入力欄を隠す'],p:'正しいパスワードを知られていても、ほかの要素がなければログインできない。',steps:['リスト攻撃はパスワード自体が正しいので、文字数制限では防げない','スマホのワンタイムコードなど別の要素を求めれば突破されない','利用者側の対策は、パスワードの使い回しをしないこと'],trap:'総当たり攻撃の対策(長く複雑に・ロックアウト)と混同するミス。',e:'多要素認証は多くの攻撃に有効。'},
+{id:'x-s9',u:4,cat:'sec',q:'ゼロデイ攻撃の説明として、正しいものは？',c:['脆弱性が見つかってから、修正プログラムが提供される前にその脆弱性を突く攻撃','毎日0時に一斉に行われる攻撃','パスワードを0から順に試す攻撃','システムを0日で復旧させる手順'],p:'「ゼロデイ」は、対策(パッチ)が出る前＝対策の日がまだ0日目、という意味。',steps:['修正プログラムがまだ無いので、パッチでは防げない','多層防御(WAF・IPS・最小権限など)で被害を小さくする'],trap:'名前の「0」から時刻や数字の攻撃を想像するミス。',e:'パッチ公開後は速やかに適用する。'},
+{id:'x-s10',u:4,cat:'sec',q:'WAF(Web Application Firewall)の役割として、正しいものは？',c:['Web アプリへの通信内容を検査し、SQL インジェクションや XSS などの攻撃を遮断する','IP アドレスとポート番号だけで通信を許可・拒否する','社外から社内 LAN に暗号化された通信路を作る','ログを集めて関連づけて分析する'],p:'ファイアウォールは「宛先」、WAF は「中身」を見る。',steps:['IP とポートで判断 → 普通のファイアウォール','暗号化された通信路 → VPN','ログの分析 → SIEM','通信の中身(リクエストの内容)を見る → WAF'],trap:'名前に「ファイアウォール」とあるので、通常のファイアウォールと同じと思うミス。',e:'WAF は Web アプリの手前に置く。'},
+{id:'x-s11',u:4,cat:'sec',q:'インターネットに公開する Web サーバを置く場所として、最も適切なものは？',c:['DMZ','社内 LAN の中','人事データベースと同じセグメント','社員の PC と同じネットワーク'],p:'外から接続されるサーバは、社内 LAN と分けた区画に置く。',steps:['公開サーバは攻撃を受けやすい','DMZ に置けば、乗っ取られても社内 LAN までは届きにくい'],trap:'「社内のほうが安全」と考えて社内 LAN に置くと、侵入されたときに被害が広がる。',e:'DMZ＝緩衝地帯。'},
+{id:'x-s12',u:4,cat:'sec',q:'在宅勤務で、公衆 Wi-Fi から社内システムを使うときに VPN を使う主な目的は？',c:['通信を暗号化して、盗聴や改ざんを防ぐ','PC をウイルスから守る','通信速度を上げる','パスワードを覚えなくてよくする'],p:'VPN はインターネット上に、暗号化された専用の通り道を作る。',steps:['公衆 Wi-Fi は第三者に通信を見られるおそれがある','VPN で暗号化すれば、途中で見られても内容はわからない'],trap:'VPN はウイルス対策ではない。PC の対策は別に必要。',e:'暗号化と認証で安全な通信路を作る。'},
+{id:'x-s13',u:4,cat:'sec',q:'情報セキュリティの3要素のうち「可用性」を高める対策は？',c:['サーバを二重化し、片方が止まってももう片方で動き続けるようにする','データを暗号化する','ファイルのハッシュ値を記録する','アクセス権を最小限にする'],p:'可用性＝使いたいときに使えること。',steps:['暗号化・アクセス権 → 機密性','ハッシュ値 → 完全性','止まらないようにする(二重化・バックアップ) → 可用性'],trap:'どれも「良い対策」なので、3要素のどれに当たるかで選ぶ。',e:'冗長化・負荷分散・DoS 対策などが可用性。'},
+{id:'x-s14',u:4,cat:'sec',q:'ダウンロードしたファイルが改ざんされていないことを確かめる方法として、適切なものは？',c:['配布元が公開しているハッシュ値と、手元で計算したハッシュ値を比べる','ファイル名が正しいか確かめる','ファイルサイズが 0 でないか確かめる','ファイルを開いて中身をざっと見る'],p:'1文字でも違えばハッシュ値は大きく変わる。',steps:['配布元が正しいファイルのハッシュ値を公開している','手元のファイルから同じ方法でハッシュ値を計算','一致すれば改ざんされていない(完全性)'],trap:'ファイル名やサイズは簡単に同じにできるので、確認にならない。',e:'完全性の確認にはハッシュ値やディジタル署名を使う。'},
+{id:'x-s15',u:4,cat:'sec',q:'複数のサーバのログを調べて不正アクセスを追跡するとき、各サーバの時刻を NTP で合わせておく主な理由は？',c:['複数のログの出来事を、正しい時間順に突き合わせられるようにするため','ログの容量を減らすため','ログを暗号化するため','サーバの処理を速くするため'],p:'時刻がずれていると、どちらが先に起きたかわからなくなる。',steps:['不正アクセスは複数の機器にまたがって記録される','時刻がそろっていれば、侵入 → 操作 → 持ち出しの流れを追える'],trap:'NTP は時刻を合わせる仕組みで、暗号化や圧縮とは関係ない。',e:'ログ管理では時刻同期が大前提。'},
+{id:'x-s16',u:4,cat:'sec',q:'個人情報を扱う業務を外部に委託するときの対応として、最も適切なものは？',c:['委託先の安全管理の状況を確認し、契約で対策を定め、再委託は事前承認制にする','委託すれば責任も委託先に移るので、委託元は何もしなくてよい','費用が最も安い委託先を、確認なしで選ぶ','再委託は自由にさせる'],p:'委託しても、委託元の管理責任はなくならない。',steps:['委託前：委託先の対策状況を確認する','契約：守るべき対策・報告・監査を定める','再委託：勝手にされないよう、事前の承認を条件にする'],trap:'「委託したら責任も移る」は×。監督する責任が残る。',e:'委託先管理(サプライチェーンの管理)。'},
+{id:'x-s17',u:4,cat:'sec',q:'サーバへの不正アクセスが疑われる。原因を調べるために、最初に避けるべき行動は？',c:['調査の前にサーバを再起動し、ログを消去して状態をきれいにする','ネットワークから切り離す','ログを別の場所にコピーして保全する','決められた窓口に報告する'],p:'証拠(ログやメモリの内容)を消すと、原因も被害範囲もわからなくなる。',steps:['切り離し・報告・ログの保全はどれも適切','再起動やログ消去は証拠を消してしまう','問題文は「避けるべき」ものを聞いている点に注意'],trap:'「避けるべきもの」を聞かれているのに、適切な対応を選んでしまうミス。問いの向きを最初に確認。',e:'証拠保全はインシデント対応の基本。'},
+{id:'x-s18',u:4,cat:'sec',q:'パスワードを保存するときに、ハッシュ化の前に「ソルト」を付ける主な目的は？',c:['同じパスワードでも利用者ごとに異なるハッシュ値になるようにし、一覧表による逆引きを難しくする','ハッシュ値から元のパスワードに戻せるようにする','ハッシュ化の処理を速くする','パスワードの文字数を減らす'],p:'ソルトは利用者ごとに違うランダムな値。',steps:['ソルトが無いと、同じパスワードは同じハッシュ値になる','よく使われるパスワードのハッシュ値の一覧表(レインボーテーブル)で逆引きされる','ソルトを付ければ、一覧表が使えなくなる'],trap:'ハッシュは元に戻せない。「戻せるようにする」は誤り。',e:'ソルト＋ハッシュが安全な保存方法。'},
+{id:'x-s19',u:4,cat:'sec',q:'リスク対応のうち「リスク回避」にあたるものは？',c:['個人情報の漏えいが心配なので、その個人情報を集めるサービス自体をやめる','漏えいに備えてサイバー保険に加入する','データを暗号化して漏えいしても読めないようにする','影響が小さいので特に対策をしない'],p:'回避＝リスクの原因となる活動そのものをやめる。',steps:['保険 → 移転','暗号化 → 低減','何もしない → 受容','活動をやめる → 回避'],trap:'どれも「リスクへの対応」なので、4種類の定義に当てはめて選ぶ。',e:'回避・低減・移転・受容の4つ。'},
+{id:'x-s20',u:4,cat:'sec',q:'電子証明書が、有効期限内でも途中で取り消されていないかを確認するために使うものは？',c:['CRL(証明書失効リスト)','SPF','WAF','NTP'],p:'秘密鍵が漏れたときなどは、有効期限内でも証明書が失効(取り消し)される。',steps:['失効した証明書の一覧を認証局が公開している','それが CRL(OCSP で問い合わせる方法もある)'],trap:'期限内なら必ず有効、と考えるミス。',e:'証明書の検証では、署名・期限・失効の3つを確かめる。'}
+];
+
 /* ---- question bank ---- */
 const BANK={};
 Object.values(LESSONS).forEach(l=>(l.quiz||[]).forEach((q,i)=>{q.id=l.id+'-'+i;q.from=l.title;BANK[q.id]=q}));
 DRILL.forEach((q,i)=>{q.id='d-'+i;q.from=q.cat==='sec'?'セキュリティ':'実戦ドリル';BANK[q.id]=q});
+QX.forEach(q=>{q.from=['','擬似言語','アルゴリズム','データ構造','セキュリティ'][q.u]+'演習';if(!q.cat)q.cat='algo';BANK[q.id]=q});
 Object.values(BANK).forEach(q=>{if(!q.cat)q.cat=q.id.startsWith('sec-')?'sec':q.id.startsWith('intro-')?'intro':'algo'});
 const ORDER=UNITS.flatMap(u=>u.ids);
+Object.values(BANK).forEach(q=>{if(q.u!==undefined)return;const lid=q.id.split('-')[0];const ui=UNITS.findIndex(u=>u.ids.includes(lid));q.u=ui>=0?ui:(q.cat==='sec'?4:2)});
+DRILL.forEach(q=>{if(q.cat==='sec')return;const t=q.q+(q.code||'');q.u=/スタック|キュー|木|ハッシュ|リスト|ヒープ|グラフ/.test(t)?3:/ソート|探索|再帰|互除|素数|併合|マージ|パターン|lower|upper|二分/.test(t)?2:1});
 const TT={
 'var-1':[['行','n'],['1',10],['2',20],['3',17],['4',1]],
 'while-1':[['k','c'],[1,0],[2,1],[4,2],[8,3],[16,4],[32,5]],
@@ -3216,7 +3407,7 @@ function viewHome(){
  const nw=P.wrong.filter(id=>BANK[id]).length;
  h+='<section class="sec"><h2 class="sh">練習する</h2><div class="tools">'+
   '<button class="tool main" onclick="go(\'moshi\')"><span class="ti">⏱</span><b>模擬試験</b><small>時間を計って本番の練習</small></button>'+
-  '<button class="tool" onclick="go(\'drill\')"><span class="ti">🎯</span><b>実戦ドリル</b><small>全問からランダムに10問</small></button>'+
+  '<button class="tool" onclick="go(\'practice\')"><span class="ti">📝</span><b>問題演習</b><small>単元別に'+Object.values(BANK).filter(q=>q.cat!=='intro').length+'問</small></button>'+'<button class="tool" onclick="go(\'drill\')"><span class="ti">🎯</span><b>実戦ドリル</b><small>全問からランダムに10問</small></button>'+
   '<button class="tool'+(nw?' alert':'')+'" onclick="go(\'review\')"><span class="ti">🔁</span><b>復習</b><small>'+(nw?'間違えた問題が '+nw+'問':'間違えた問題はありません')+'</small></button></div></section>';
  h+='<section class="sec"><h2 class="sh">調べる</h2><div class="tools">'+
   '<button class="tool main" onclick="go(\'guide\')"><span class="ti">🧭</span><b>解き方ガイド</b><small>読む順番・穴埋めのコツ・ワナ集</small></button>'+
@@ -3482,6 +3673,20 @@ function traceTable(steps,cur){
  return h+'</tbody></table>';
 }
 
+
+/* ---- 解説(ポイント → 手順 → よくあるミス) ---- */
+function qSteps(q){if(q.steps)return q.steps;const ss=(q.e||'').split(/(?<=。)/).map(x=>x.trim()).filter(Boolean);return ss.length>=2?ss:null}
+function expBody(q){
+ const steps=qSteps(q);let h='';
+ if(q.p)h+='<div class="xpt"><b>ポイント</b>'+esc(q.p)+'</div>';
+ if(steps){h+='<div class="xsteps" data-n="1"><div class="xsl">解き方</div><ol>'+steps.map((t,i)=>'<li'+(i?' class="hid"':'')+'>'+esc(t)+'</li>').join('')+'</ol>'+(steps.length>1?'<button type="button" class="xnext" onclick="xNext(this)">手を動かして次へ（1 / '+steps.length+'）</button>':'')+'</div>';
+  if(q.steps&&q.e)h+='<p class="xsum">'+esc(q.e)+'</p>'}
+ else h+='<p>'+esc(q.e)+'</p>';
+ if(q.trap)h+='<div class="xtrap"><b>よくあるミス</b>'+esc(q.trap)+'</div>';
+ return h}
+function xNext(b){const box=b.parentNode,li=box.querySelectorAll('li'),n=+box.dataset.n;if(n<li.length){li[n].classList.remove('hid');li[n].classList.add('pop');box.dataset.n=n+1}
+ if(n+1>=li.length)b.remove();else b.textContent='手を動かして次へ（'+(n+1)+' / '+li.length+'）'}
+
 /* ---- quiz engine ---- */
 function runQuiz(qs,{title,small,lessonId,back}){
  stopTimer();keyHandler=null;
@@ -3491,7 +3696,7 @@ function runQuiz(qs,{title,small,lessonId,back}){
   const q=qs[st.i];
   const opts=shuffle(q.c.map((t,k)=>({t,ok:k===0})));
   let h=topbar(small,title,back)+'<div class="wrap">';
-  h+='<div class="qhead"><span>問 '+(st.i+1)+' / '+qs.length+(lessonId?'':'　・ '+esc(q.from))+'</span><span class="dots">'+qs.map((_,k)=>'<i class="'+(k<st.i?(st.res[k]?'ok':'ng'):k===st.i?'now':'')+'"></i>').join('')+'</span></div>';
+  h+='<div class="qhead"><span>問 '+(st.i+1)+' / '+qs.length+(lessonId?'':'　・ '+esc(q.from))+'</span>'+(qs.length>15?'<span class="qbar"><i style="width:'+(st.i/qs.length*100)+'%"></i></span>':'<span class="dots">'+qs.map((_,k)=>'<i class="'+(k<st.i?(st.res[k]?'ok':'ng'):k===st.i?'now':'')+'"></i>').join('')+'</span>')+'</div>';
   h+='<div class="qtext">'+esc(q.q).replace(/\n/g,'<br>')+'</div>';
   if(q.code)h+='<div class="qcode">'+q.code.split('\n').map(hi).join('\n')+'</div>';
   h+='<div class="choices">'+opts.map((o,k)=>'<button class="ch" data-k="'+k+'"><span class="lb">'+KANA[k]+'</span><span class="tx">'+esc(o.t)+'</span></button>').join('')+'</div><div id="exp"></div></div>';
@@ -3499,9 +3704,9 @@ function runQuiz(qs,{title,small,lessonId,back}){
   app.querySelectorAll('.ch').forEach(b=>b.onclick=()=>{
    const k=+b.dataset.k,ok=opts[k].ok;st.res[st.i]=ok;if(ok){burst(b);floatXP(b,10)}
    app.querySelectorAll('.ch').forEach((x,j)=>{x.disabled=true;if(opts[j].ok)x.classList.add('ok');else if(j===k)x.classList.add('ng')});
-   if(ok)P.wrong=P.wrong.filter(x=>x!==q.id);else if(!P.wrong.includes(q.id))P.wrong.push(q.id);save();
+   if(ok){P.wrong=P.wrong.filter(x=>x!==q.id);P.okq=P.okq||{};P.okq[q.id]=1}else if(!P.wrong.includes(q.id))P.wrong.push(q.id);save();
    const CHEER_OK=['正解！','その通り！','ナイス！','いいね、正解！'],CHEER_NG=['おしい！','ここは要チェック。','ドンマイ、次で取り返そう。'];
-   document.getElementById('exp').innerHTML='<div class="exp '+(ok?'okx':'ngx')+'"><div class="vrow">'+mascot(ok?'happy':'sad')+'<span class="v '+(ok?'ok':'ng')+'">'+(ok?CHEER_OK[st.i%CHEER_OK.length]:CHEER_NG[st.i%CHEER_NG.length]+' 正解は「'+esc(q.c[0])+'」')+'</span></div>'+esc(q.e)+(TT[q.id]?'<div class="vlabel" style="margin-top:10px">トレース表</div>'+miniTable(TT[q.id]):'')+'</div>'+termFigHTML(q,lessonId||q.id.split('-')[0]);
+   document.getElementById('exp').innerHTML='<div class="exp '+(ok?'okx':'ngx')+'"><div class="vrow">'+mascot(ok?'happy':'sad')+'<span class="v '+(ok?'ok':'ng')+'">'+(ok?CHEER_OK[st.i%CHEER_OK.length]:CHEER_NG[st.i%CHEER_NG.length]+' 正解は「'+esc(q.c[0])+'」')+'</span></div>'+expBody(q)+(TT[q.id]?'<div class="vlabel" style="margin-top:10px">トレース表</div>'+miniTable(TT[q.id]):'')+'</div>'+termFigHTML(q,lessonId||q.id.split('-')[0]);
    const last=st.i===qs.length-1;
    ctrl.innerHTML='<div class="ctrl"><div class="in"><button class="cb main" id="qn">'+(last?'結果を見る':'次の問題 →')+'</button></div></div>';
    document.getElementById('qn').onclick=()=>{if(last)finish();else{st.i++;render()}};
@@ -3678,7 +3883,7 @@ function finishMock(M,timeup){
  M.qs.forEach((q,k)=>{const sec=Math.round(M.spent[k]/1000),o=M.opts[k],a=M.ans[k];
   h+='<details class="mrev '+(res[k]?'ok':'ng')+'"><summary><span class="mk">'+(res[k]?'○':'✕')+'</span><span class="mq">問'+(k+1)+'　'+esc(q.q.split('\n')[0]).slice(0,40)+'</span><span class="mt">'+(sec>=300?'⏱':'')+Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0')+'</span></summary>'+
    (q.code?'<div class="qcode">'+q.code.split('\n').map(hi).join('\n')+'</div>':'')+
-   '<p class="mya">あなたの答え：'+(a===null?'<b style="color:var(--ng)">未回答</b>':esc(o[a].t))+'</p><p class="mca">正解：<b>'+esc(q.c[0])+'</b></p><p>'+esc(q.e)+'</p>'+(TT[q.id]?miniTable(TT[q.id]):'')+termFigHTML(q,q.id.split('-')[0])+'</details>'});
+   '<p class="mya">あなたの答え：'+(a===null?'<b style="color:var(--ng)">未回答</b>':esc(o[a].t))+'</p><p class="mca">正解：<b>'+esc(q.c[0])+'</b></p>'+expBody(q)+(TT[q.id]?miniTable(TT[q.id]):'')+termFigHTML(q,q.id.split('-')[0])+'</details>'});
  h+='</div>';app.innerHTML=h;window.scrollTo(0,0);
  ctrl.innerHTML='<div class="ctrl"><div class="in"><button class="cb" style="flex:1" onclick="go(\'review\')">間違えた問題を復習</button><button class="cb main" onclick="go(\'moshi\')">もう一度</button></div></div>';
 }
@@ -3726,15 +3931,30 @@ function viewGuide(){
 
 /* ---- router ---- */
 function go(h){if(location.hash==='#'+h)route();else location.hash=h}
+
+/* ---- 問題演習(単元別) ---- */
+function viewPractice(){
+ const all=Object.values(BANK).filter(q=>q.cat!=='intro');const ok=P.okq||{};
+ let h=topbar('単元ごとに10問ずつ','問題演習','home')+'<div class="wrap"><div class="pintro">'+mascot('normal')+'<p>単元を選んで10問ずつ解こう。まだ正解していない問題から先に出るよ。解説は「ポイント → 解き方 → よくあるミス」の順。</p></div><div class="pgrid">';
+ [1,2,3,4].forEach(u=>{const qs=all.filter(q=>q.u===u),n=qs.filter(q=>ok[q.id]).length;
+  h+='<div class="pcard" style="--c:'+UCOLOR[u]+'"><div class="ph"><span class="uic">'+UABBR[u]+'</span><b>'+UTITLE[u]+'</b></div><div class="ubar"><i style="width:'+(n/qs.length*100)+'%"></i></div><small>正解済み '+n+' / '+qs.length+'問</small><div class="pbtn"><button class="cb main" onclick="go(\'practice-'+u+'\')">10問解く</button><button class="cb" onclick="go(\'practice-'+u+'-all\')">全'+qs.length+'問</button></div></div>'});
+ const n=all.filter(q=>ok[q.id]).length;
+ h+='</div><div class="pcard" style="--c:var(--acc)"><div class="ph"><span class="uic">全</span><b>全単元ミックス</b></div><div class="ubar"><i style="width:'+(n/all.length*100)+'%"></i></div><small>正解済み '+n+' / '+all.length+'問</small><div class="pbtn"><button class="cb main" onclick="go(\'drill\')">ランダム10問</button></div></div></div>';
+ app.innerHTML=h;ctrl.innerHTML=''}
+function practiceSet(u,allMode){const ok=P.okq||{};const qs=Object.values(BANK).filter(q=>q.cat!=='intro'&&q.u===u);
+ if(allMode)return shuffle(qs);const a=shuffle(qs.filter(q=>!ok[q.id])),b=shuffle(qs.filter(q=>ok[q.id]));return a.concat(b).slice(0,10)}
+
 function route(){
  stopTimer();stopMock();keyHandler=null;window.scrollTo(0,0);document.documentElement.style.removeProperty('--uc');
  const h=(location.hash||'').slice(1)||'home';
  const TABMAP={home:'home',zukan:'zukan',yougo:'zukan',cheat:'zukan',guide:'zukan',moshi:'moshi',kiroku:'kiroku'};
- setTabs(h.startsWith('z-')?'zukan':TABMAP[h]!==undefined?TABMAP[h]:(LESSONS[h]||h.startsWith('quiz-')||['drill','review','daily'].includes(h)?null:'home'));
+ setTabs(h.startsWith('z-')?'zukan':TABMAP[h]!==undefined?TABMAP[h]:(LESSONS[h]||h.startsWith('quiz-')||['drill','review','daily','practice'].includes(h)||h.startsWith('practice-')?null:'home'));
  if(LESSONS[h])return viewLesson(h);
  if(h.startsWith('quiz-')&&LESSONS[h.slice(5)]){const id=h.slice(5);const l=LESSONS[id];return runQuiz(l.quiz,{title:l.title,small:'確認問題',lessonId:id,back:id})}
  if(h==='drill')return runQuiz(shuffle(Object.values(BANK).filter(q=>q.cat!=='intro')).slice(0,10),{title:'実戦ドリル',small:'ランダム10問'});
  if(h==='review')return runQuiz(shuffle(P.wrong.filter(id=>BANK[id]).map(id=>BANK[id])),{title:'復習',small:'間違えた問題'});
+ if(h==='practice')return viewPractice();
+ if(h.startsWith('practice-')){const m=h.split('-'),u=+m[1];if(u>=1&&u<=4){document.documentElement.style.setProperty('--uc',UCOLOR[u]);return runQuiz(practiceSet(u,m[2]==='all'),{title:UTITLE[u],small:'問題演習',back:'practice'})}}
  if(h==='cheat')return viewCheat();
  if(h==='kiroku')return viewKiroku();
  if(h==='guide')return viewGuide();
