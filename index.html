@@ -762,6 +762,21 @@ h1,h2,h3,.top .tt b,.result .big,.ks b,.fact b,.zc h3,.sh,.zh,.guide h2,.stat .v
 .shp b{background:var(--acc)}.sht b{background:#c98a00}.she{color:var(--mute);font-size:14px;line-height:1.6}.shm{margin-top:6px;font-size:13px;color:var(--ink);background:var(--bg);border-radius:8px;padding:6px 10px}
 @media print{#tabs,.top,.ctrl,.noprint{display:none!important}body{background:#fff!important}.sheet .sh1{border-color:#bbb}.qcode{box-shadow:none}}
 .patlink.surv{border-color:#d0405a;background:#fde8ec;margin-bottom:10px}
+
+.scard{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:12px 14px;margin:12px 0}.card .scard{border:0;padding:0;margin:0;background:none}
+.sct b{display:block}.sct small{color:var(--mute);font-size:12px}.scv{display:flex;align-items:baseline;gap:6px;margin:6px 0}.scn{font-family:var(--fd,inherit);font-size:34px;line-height:1}.scv small{color:var(--mute)}
+.scd{margin-left:auto;font-size:12.5px;font-weight:800}.scd.up{color:var(--ok)}.scd.dn{color:var(--ng)}
+.scbar{position:relative;height:10px;border-radius:9px;background:var(--line);overflow:visible}.scbar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--acc),#2b9457)}.scbar em{position:absolute;top:-4px;width:2px;height:18px;background:var(--ink)}
+.scl{display:flex;justify-content:space-between;font-size:11px;color:var(--mute);margin-top:4px}
+.dtab{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.5px}.dtab th{text-align:left;white-space:nowrap;padding:7px 8px;vertical-align:top;color:var(--c);border-bottom:1px solid var(--line)}.dtab td{padding:7px 8px;border-bottom:1px solid var(--line);line-height:1.55}
+.dfg .uic{color:#fff;border-radius:8px;padding:2px 8px;font-size:12px;font-weight:800}
+.reffab{position:fixed;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:60;border:2px solid var(--acc);background:var(--card);color:var(--acc);border-radius:999px;padding:8px 14px;font-weight:800;font-size:13px;box-shadow:0 4px 14px rgba(20,30,60,.18);cursor:pointer}
+.reffab[hidden]{display:none}
+.refdlg{width:min(560px,94vw);max-height:84vh;border:2px solid var(--ink);border-radius:18px;padding:0;background:var(--card);color:var(--ink)}.refdlg::backdrop{background:rgba(10,15,30,.45)}
+.refh{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card)}
+.refq{margin:10px 14px;width:calc(100% - 28px);box-sizing:border-box;border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;font:inherit;background:var(--bg);color:var(--ink)}
+.refb{padding:0 14px 14px}.refs{font-size:12px;font-weight:800;color:var(--mute);margin:10px 0 4px}.refr{display:grid;grid-template-columns:minmax(0,42%) 1fr;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line);font-size:13px;line-height:1.5;overflow-wrap:anywhere}.refr code{font-family:"JetBrains Mono",monospace;font-size:12px}
+@media print{.reffab{display:none}}
 </style>
 </head>
 <body>
@@ -3844,6 +3859,7 @@ function viewHome(){
  h+='<div class="stats"><div class="stat"><span class="v">'+done+'<small>/'+ORDER.length+'</small></span><span class="k">クリアしたレッスン</span></div>'+
   (ed!=null&&ed>=0?'<div class="stat deadline"><span class="v">'+ed+'<small>日</small></span><span class="k">試験まで</span></div>':'<div class="stat"><span class="v">'+st+'<small>日</small></span><span class="k">連続学習</span></div>')+
   '<div class="stat"><span class="ring" style="--p:'+(xp%100)+'%"><span>'+level()+'</span></span><span class="k">'+btitle()+'</span></div></div>';
+ h+=scoreCard();
  h+=STORE_OK?'<button class="savest" onclick="go(\'kiroku\')"><span>💾 記録はこのスマホに自動保存'+(P.updated?'(最終 '+fmtTime(P.updated)+')':'')+'</span>'+(st?'<b>🔥 '+st+'日連続</b>':'')+'</button>':'<div class="savest ng">⚠ この閲覧モード(プライベートブラウズ等)では記録が保存されません</div>';
  h+='<section class="road-wrap" aria-label="合格への道"><div class="rowb"><h2>合格への道</h2><span class="small muted">丸を押すとその単元のレッスンへ</span></div>'+roadHTML()+'</section>';
  {const q=dailyQ();const doneToday=todayStats().daily;
@@ -3867,6 +3883,7 @@ function viewHome(){
  h+='<section class="sec"><h2 class="sh">調べる</h2><div class="tools">'+
   '<button class="tool main" onclick="go(\'guide\')"><span class="ti">🧭</span><b>解き方ガイド</b><small>読む順番・穴埋めのコツ・ワナ集</small></button>'+
   '<button class="tool" onclick="go(\'zukan\')"><span class="ti">📚</span><b>図解ずかん</b><small>'+Z.length+'枚の図で知識を整理</small></button>'+
+  '<button class="tool" onclick="go(\'diff\')"><span class="ti">🔍</span><b>見分け表</b><small>まぎらわしい用語を'+DIFF_GROUPS.length+'の仲間で比べる</small></button>'+
   '<button class="tool" onclick="go(\'yougo\')"><span class="ti">🔤</span><b>用語辞典</b><small>'+GLOSSB.length+'語。タップで図へ</small></button>'+
   '<button class="tool" onclick="go(\'cheat\')"><span class="ti">📘</span><b>早見表</b><small>擬似言語の書き方</small></button></div></section>';
  P.badges=P.badges||{};
@@ -4159,7 +4176,7 @@ function runQuiz(qs,{title,small,lessonId,back,survival}){
   if((P.memo||{})[q.id])h+='<div class="memopre">📝 前回の自分のメモ：'+esc(P.memo[q.id])+'</div>';
   if(q.p)h+='<div class="hintw"><button type="button" class="hintb" onclick="this.nextElementSibling.hidden=false;this.remove()">💡 ヒントを見る</button><div class="hintx" hidden>💡 '+esc(q.p)+'</div></div>';
   h+='<div class="choices">'+opts.map((o,k)=>'<button class="ch" data-k="'+k+'"><span class="lb">'+KANA[k]+'</span><span class="tx">'+esc(o.t)+'</span></button>').join('')+'</div><button type="button" class="dunno">🤷 わからない(答えを見る)</button><div id="exp"></div></div>';
-  app.innerHTML=h;ctrl.innerHTML='';window.scrollTo(0,0);
+  app.innerHTML=h;ctrl.innerHTML='';window.scrollTo(0,0);refFab(true);
   if(window._qt)clearInterval(window._qt);window._qt=null;const qc=document.getElementById('qclock');
   if(qc){const t0=Date.now();window._qt=setInterval(()=>{const e=Math.floor((Date.now()-t0)/1000);qc.textContent=Math.floor(e/60)+':'+String(e%60).padStart(2,'0');qc.classList.toggle('over',e>=300)},1000)}
   const answer=b=>{if(window._qt){clearInterval(window._qt);window._qt=null}const hb=app.querySelector('.hintb');if(hb)hb.remove();const dnb=app.querySelector('.dunno');if(dnb)dnb.remove();
@@ -4177,6 +4194,7 @@ function runQuiz(qs,{title,small,lessonId,back,survival}){
   app.querySelectorAll('.ch').forEach(b=>b.onclick=()=>answer(b));const dn=app.querySelector('.dunno');if(dn)dn.onclick=()=>answer(null);
  }
  function finish(){
+  refFab(false);
   if(survival)qs=qs.slice(0,st.res.length);
   const sc=st.res.filter(Boolean).length;
   if(survival){const best=P.surv||0;const nb=sc>best;if(nb){P.surv=sc;save()}setTimeout(()=>toast(nb?'自己ベスト更新！ '+sc+'問連続':'自己ベストは '+best+'問連続'),300)}
@@ -4201,9 +4219,7 @@ function runQuiz(qs,{title,small,lessonId,back,survival}){
  render();
 }
 
-function viewCheat(){
- stopTimer();keyHandler=null;ctrl.innerHTML='';
- const rows=[
+const CHEAT_ROWS=[
  ['整数型: x ← 5','変数の宣言と代入(実数型・文字列型・論理型もある)'],
  ['x ← x + 1','右辺を計算してから左辺に入れる'],
  ['=  ≠  <  ≤  >  ≥','比較。「=」は等しいかの判定であって代入ではない'],
@@ -4227,6 +4243,9 @@ function viewCheat(){
  ['x.add(5)','インスタンス x のメソッド add を呼ぶ'],
  ['(i mod N) + 1','1〜N を循環する番号(環状キューなどで頻出)'],
  ['// コメント','説明書き。実行されない']];
+function viewCheat(){
+ stopTimer();keyHandler=null;ctrl.innerHTML='';
+ const rows=CHEAT_ROWS;
  let h=topbar('早見表','擬似言語の書き方')+'<div class="wrap"><div class="card prose"><table><tr><th>書き方</th><th>意味</th></tr>'+rows.map(r=>'<tr><td><code>'+esc(r[0])+'</code></td><td>'+esc(r[1])+'</td></tr>').join('')+'</table>';
  h+='<h3>演算子の優先順位(高い順)</h3><ol><li><code>not</code>、単項の <code>＋ −</code></li><li><code>× ÷ mod</code></li><li><code>＋ −</code></li><li><code>= ≠ &lt; ≤ &gt; ≥</code></li><li><code>and</code></li><li><code>or</code></li></ol>';
  h+='<h3>トレースのやり方(本番用)</h3><ol><li>試験中に使えるメモ用紙に、変数名を横一列に書く(使える用紙や筆記具は受験案内で確認)</li><li>1行実行するごとに、値が変わった変数だけ下に書き足す</li><li>配列は箱を描いて、番号(1から)を上に振る</li><li>ループは「今何周目か」と条件の真偽を毎回書く</li><li>関数呼び出しは「どこで待っているか」を矢印で残す</li></ol></div></div>';
@@ -4251,6 +4270,7 @@ function viewKiroku(){
  let strip='';const d=new Date();d.setDate(d.getDate()-13);
  for(let i=0;i<14;i++){const k=dkey(d);const on=P.days[k];strip+='<div class="dd'+(on?' on':'')+(i===13?' today':'')+'"><i></i><span>'+(d.getMonth()+1)+'/'+d.getDate()+'</span></div>';d.setDate(d.getDate()+1)}
  h+='<div class="card"><div class="vlabel">この2週間</div><div class="strip">'+strip+'</div></div>';
+ h+='<div class="card">'+scoreCard()+'</div>';
  h+=missHabitHTML();
  // unit accuracy
  {const ok=P.okq||{},wr=new Set(P.wrong);const rows=[1,2,3,4].map(u=>{const qs=Object.values(BANK).filter(q=>q.u===u&&isMain(q));const c=qs.filter(q=>ok[q.id]).length,w=qs.filter(q=>wr.has(q.id)).length;return {u,n:qs.length,c,w}});
@@ -4414,6 +4434,7 @@ function viewPractice(){
  const n=all.filter(q=>ok[q.id]).length;
  {const tq=Object.values(BANK).filter(q=>q.cat==='term'),tn=tq.filter(q=>ok[q.id]).length;h+='<div class="pcard" style="--c:#7a55e0"><div class="ph"><span class="uic">語</span><b>用語チェック</b></div><div class="ubar"><i style="width:'+(tn/tq.length*100)+'%"></i></div><small>用語辞典から「意味 → 用語」の4択。正解済み '+tn+' / '+tq.length+'問</small><div class="pbtn"><button class="cb main" onclick="go(\'practice-terms\')">10問解く</button></div></div>'}
  h+='<button class="patlink surv" onclick="go(\'survival\')"><span>🔥</span><b>連続正解チャレンジ</b><small>全単元から出題。1問でも間違えたら終わり。自己ベスト '+(P.surv||0)+'問</small></button>';
+ h+='<button class="patlink" style="margin-bottom:10px" onclick="go(\'diff\')"><span>🔍</span><b>まぎらわしい用語の見分け</b><small>'+DIFF_GROUPS.length+'の仲間・'+DIFF_GROUPS.reduce((a,g)=>a+g.items.length,0)+'語を表で比べてクイズ</small></button>';
  h+='<button class="patlink" onclick="go(\'patterns\')"><span>🧩</span><b>よく出る問題形式から選ぶ</b><small>空欄穴埋め・実行結果・回数・事例… 型ごとのコツつき</small></button>';
  h+='</div><div class="pcard" style="--c:var(--acc)"><div class="ph"><span class="uic">全</span><b>全単元ミックス</b></div><div class="ubar"><i style="width:'+(n/all.length*100)+'%"></i></div><small>正解済み '+n+' / '+all.length+'問</small><div class="pbtn"><button class="cb main" onclick="go(\'drill\')">ランダム10問</button></div></div></div>';
  app.innerHTML=h;ctrl.innerHTML=''}
@@ -4515,11 +4536,79 @@ function viewWrongs(){
  app.innerHTML=h+'</div>';
  ctrl.innerHTML='<div class="ctrl"><div class="in"><button class="cb main" onclick="go(\'review\')">まとめて復習する('+ids.length+'問)</button></div></div>'}
 
+
+/* ================= 科目Aから移植(第2弾) ================= */
+/* ---- まぎらわしい用語の見分け：同じ仲間どうしで選ばせる ---- */
+const DIFF_GROUPS=[
+ {id:'sort',u:2,label:'整列(ソート)',items:[['バブルソート','隣り合う2つを比べ、順序が逆なら入れかえることをくり返す'],['選択ソート','残りの中から最小値を探し、残りの先頭と入れかえることをくり返す'],['挿入ソート','整列済みの部分の正しい位置に、次の要素を差しこんでいく'],['マージソート','半分に分けることをくり返し、整列しながら併合していく'],['クイックソート','基準値より小さいグループと大きいグループに分けることを、再帰的にくり返す']]},
+ {id:'search',u:2,label:'探索のしかた',items:[['線形探索','先頭から1つずつ順に調べる。整列していなくても使える'],['二分探索','整列済みのデータで、まん中と比べて範囲を半分ずつにしぼる'],['ハッシュ探索','キーから計算した位置を直接見に行く'],['幅優先探索','出発点に近い頂点から順に調べる。キューを使う'],['深さ優先探索','行けるところまで奥へ進み、行き止まりで戻る。スタックや再帰を使う']]},
+ {id:'ds',u:3,label:'データ構造',items:[['スタック','最後に入れたものを最初に取り出す(後入れ先出し)'],['キュー','最初に入れたものを最初に取り出す(先入れ先出し)'],['連結リスト','各要素が次の要素の場所を持ち、つなぎかえで挿入・削除できる'],['配列','同じ型のデータを番号つきで並べ、番号で直接読み書きできる'],['二分探索木','左の子孫は自分より小さく、右の子孫は自分より大きい木'],['ヒープ','親が子より常に小さい(または大きい)完全二分木']]},
+ {id:'trav',u:3,label:'木のたどり方',items:[['先行順','自分 → 左の部分木 → 右の部分木 の順に訪れる'],['中間順','左の部分木 → 自分 → 右の部分木 の順に訪れる。二分探索木では昇順になる'],['後行順','左の部分木 → 右の部分木 → 自分 の順に訪れる'],['レベル順','根から近い段ごとに、左から右へ訪れる']]},
+ {id:'loop',u:1,label:'くり返しの書き方',items:[['while','条件を先に調べてから中身を実行する(前判定)。最初に偽なら1回も実行しない'],['do 〜 while','中身を先に実行してから条件を調べる(後判定)。最低1回は実行する'],['for','変数を決まった値から決まった値まで、決まった幅で変えながらくり返す']]},
+ {id:'bound',u:2,label:'二分探索の仲間',items:[['lowerBound','整列済みの配列で、x 以上の値が最初に現れる位置'],['upperBound','整列済みの配列で、x より大きい値が最初に現れる位置'],['答えで二分探索','答えの候補の範囲を、条件を満たすかどうかで半分ずつしぼる']]},
+ {id:'order',u:2,label:'計算量',items:[['O(1)','データの量に関係なく、一定の手間で終わる(配列の番号指定など)'],['O(log n)','1回ごとに範囲が半分になる(二分探索など)'],['O(n)','全部の要素を1回ずつ見る(線形探索など)'],['O(n log n)','分けて併合するような効率のよい整列(マージソートなど)'],['O(n²)','全部の組み合わせを調べる二重ループ(バブルソートなど)']]},
+ {id:'web',u:4,label:'Web アプリへの攻撃',items:[['SQL インジェクション','入力した文字列で SQL 文を書きかえ、データベースを不正に操作する'],['クロスサイトスクリプティング','ページに埋めこまれたスクリプトを、閲覧者のブラウザで実行させる'],['CSRF','ログイン中の利用者に、本人が意図しない処理のリクエストを送らせる'],['ディレクトリトラバーサル','ファイル名に ../ などを入れ、公開していないファイルを読む'],['セッションハイジャック','盗んだセッション ID を使い、本人になりすます']]},
+ {id:'mail',u:4,label:'メールの安全のしくみ',items:[['SPF','送信元のメールサーバの IP アドレスを DNS で照合する'],['DKIM','送信側が付けたディジタル署名で、送信元と改ざんの有無を確かめる'],['DMARC','SPF・DKIM で認証に失敗したメールの扱い方を、送信側が方針として示す'],['S/MIME','メール本文の暗号化と、送信者のディジタル署名を行う']]},
+ {id:'crypto',u:4,label:'暗号・ハッシュ・署名',items:[['共通鍵暗号','暗号化と復号に同じ鍵を使う。処理が速いが、鍵を安全に渡す必要がある'],['公開鍵暗号','公開鍵で暗号化し、ペアの秘密鍵だけが復号できる'],['ハッシュ関数','任意の長さのデータから固定長の値を作る。元には戻せない'],['ディジタル署名','送信者の秘密鍵で作り、公開鍵で検証して、本人性と改ざんの有無を確かめる']]},
+ {id:'risk',u:4,label:'リスク対応',items:[['リスク回避','リスクの原因となる活動そのものをやめる'],['リスク低減','対策をして、起こりやすさや影響を小さくする'],['リスク移転','保険や外部委託で、損失の負担を他者に移す'],['リスク受容','影響が小さいので、特に対策せずに受け入れる']]},
+ {id:'cia',u:4,label:'情報セキュリティの要素',items:[['機密性','許可された人だけが情報を見られること'],['完全性','情報が正しく、改ざんされていないこと'],['可用性','使いたいときに使えること'],['責任追跡性','誰が何をしたかを後から追えること'],['真正性','利用者や情報が、名乗っているとおり本物であること']]},
+ {id:'guard',u:4,label:'ネットワークの守り',items:[['ファイアウォール','IP アドレスやポート番号で、通信を通すか止めるかを決める'],['WAF','Web アプリへのリクエストの中身を調べ、攻撃を止める'],['IDS','不正な通信を見つけて知らせる(止めはしない)'],['IPS','不正な通信を見つけて、その場で止める'],['VPN','インターネット上に、暗号化された専用の通り道を作る'],['DMZ','外部に公開するサーバを置く、社内 LAN と分けた区画']]},
+ {id:'auth',u:4,label:'認証のしくみ',items:[['多要素認証','知識・所持・生体のうち2種類以上を組み合わせて本人を確かめる'],['シングルサインオン','1回の認証で、複数のシステムを使えるようにする'],['ワンタイムパスワード','1回だけ使える、毎回変わるパスワード'],['リスクベース認証','いつもと違う環境からのログインのときだけ、追加の確認をする']]},
+ {id:'threat',u:4,label:'だましの手口',items:[['フィッシング','本物そっくりの偽サイトに誘導し、ID やパスワードを入力させる'],['標的型攻撃メール','特定の組織を狙い、取引先などを装ったメールでマルウェアを送りこむ'],['ソーシャルエンジニアリング','電話やのぞき見など、人の心理やすきを突いて情報を聞き出す'],['ランサムウェア','ファイルを暗号化して使えなくし、元に戻す代わりに金銭を要求する'],['ビジネスメール詐欺','取引先や経営者になりすまし、偽の口座へ送金させる']]},
+ {id:'org',u:4,label:'組織・計画・調査',items:[['CSIRT','セキュリティ事故の報告を受け、対応を指示する組織内のチーム'],['ISMS','情報セキュリティを PDCA で管理し、改善し続けるしくみ'],['BCP','災害や事故のときにも、重要な業務を続ける・早く再開するための計画'],['ペネトレーションテスト','許可を得て実際に攻撃を試し、弱点を見つけるテスト'],['フォレンジック','事故のあとに、ログなどの証拠を集めて原因を調べること']]}
+];
+(function(){
+ DIFF_GROUPS.forEach(g=>{const n=g.items.length;
+  g.items.forEach(([name,def],k)=>{
+   const mates=[1,2,3].map(d=>g.items[(k+d)%n]).filter(m=>m[0]!==name).slice(0,Math.min(3,n-1));
+   const w={};mates.forEach(m=>w[m[0]]='「'+m[0]+'」は、'+m[1]+'。');
+   const id='f-'+g.id+'-'+k;
+   BANK[id]={id,cat:'term',u:0,pat:'diff',grp:g.id,from:'見分け：'+g.label,q:'「'+def+'」にあてはまるものは？',c:[name].concat(mates.map(m=>m[0])),w,
+    p:'仲間：'+g.items.map(x=>x[0]).join('／')+'。どれもまぎらわしいので、キーワード1つで区別する。',
+    e:name+'：'+def+'。','steps':null};
+  })});
+})();
+PATS.splice(PATS.length-1,0,{id:'diff',ic:'🔍',name:'まぎらわしい用語を見分ける',freq:2,ask:'次の説明にあてはまるものはどれか。(選択肢は似た仲間どうし)',
+ tips:['仲間の用語を並べた「見分け表」で、それぞれのキーワードを1つだけ覚える','間違えたら、選んだ用語の意味がすぐ出るので、正解との違いを比べる','攻撃名と対策は1対1で覚える(SQL インジェクション ⇔ プレースホルダ など)']});
+function viewDiff(){
+ stopTimer();keyHandler=null;ctrl.innerHTML='';const ok=P.okq||{};
+ let h=topbar('似た用語をくらべて覚える','見分け表','home')+'<div class="wrap"><div class="pintro">'+mascot('normal')+'<p>まぎらわしい用語を仲間ごとに並べたよ。表で違いを見てから、その仲間だけの見分けクイズに挑戦しよう。</p></div>';
+ DIFF_GROUPS.forEach(g=>{const ids=g.items.map((_,k)=>'f-'+g.id+'-'+k),n=ids.filter(i=>ok[i]).length;
+  h+='<details class="patc dfg" style="--c:'+UCOLOR[g.u]+'"><summary><span class="uic" style="background:'+UCOLOR[g.u]+'">'+UABBR[g.u]+'</span><span class="pn2"><b>'+esc(g.label)+'</b><small>'+g.items.length+'語　・ 見分けた '+n+' / '+ids.length+'</small></span></summary>'+
+   '<table class="dtab"><tbody>'+g.items.map(([t,d])=>'<tr><th>'+esc(t)+'</th><td>'+esc(d)+'</td></tr>').join('')+'</tbody></table>'+
+   '<div class="pbtn"><button class="cb main" onclick="go(\'diff-'+g.id+'\')">この仲間を見分けるクイズ</button></div></details>'});
+ app.innerHTML=h+'<div class="pbtn"><button class="cb main" onclick="go(\'pat-diff\')">全部の仲間からランダム10問</button></div></div>'}
+/* ---- 合格力スコア(0〜1000、合格の目安 600) ---- */
+function passScore(){
+ const ok=P.okq||{},wr=new Set(P.wrong);
+ const unitP=u=>{const qs=Object.values(BANK).filter(q=>isMain(q)&&q.u===u);if(!qs.length)return .25;let s=0;qs.forEach(q=>{s+=ok[q.id]&&!wr.has(q.id)?1:wr.has(q.id)?0:.25});return s/qs.length};
+ const n=[1,2,3].map(u=>Object.values(BANK).filter(q=>isMain(q)&&q.u===u).length);
+ const algo=[1,2,3].reduce((s,u,i)=>s+unitP(u)*n[i],0)/n.reduce((a,b)=>a+b,0);
+ let sc=1000*(0.8*algo+0.2*unitP(4));
+ const m=P.mock&&P.mock['20'];if(m!=null)sc=sc*0.6+m/20*1000*0.4;
+ return Math.round(sc)}
+function scoreLog(){const k=dkey();P.slog=P.slog||{};const v=passScore();if(P.slog[k]!==v){P.slog[k]=v;const ks=Object.keys(P.slog).sort();while(ks.length>60)delete P.slog[ks.shift()];save()}return v}
+function scoreDiff(){const L=P.slog||{};const d=new Date();d.setDate(d.getDate()-7);const k7=dkey(d);const ks=Object.keys(L).sort().filter(k=>k<=k7);return ks.length?passScore()-L[ks[ks.length-1]]:null}
+function scoreCard(){const v=scoreLog(),df=scoreDiff();const pct=Math.min(100,v/10);
+ return '<div class="scard"><div class="sct"><b>合格力スコア</b><small>正答率を本番の出題数(アルゴリズム16問・セキュリティ4問)で重みづけした目安</small></div><div class="scv"><span class="scn">'+v+'</span><small>/ 1000</small>'+(df!=null?'<span class="scd '+(df>=0?'up':'dn')+'">'+(df>=0?'▲':'▼')+Math.abs(df)+'(1週間前から)</span>':'')+'</div><div class="scbar"><i style="width:'+pct+'%"></i><em style="left:60%"></em></div><div class="scl"><span>0</span><span>合格の目安 600</span><span>1000</span></div><p class="small muted" style="margin:6px 0 0">まだ解いていない問題は「当てずっぽう(25%)」として数えます。本番模試を受けると、その点数も入ります。</p></div>'}
+/* ---- いつでも早見表(問題を解きながら開ける) ---- */
+function refOpen(){let d=document.getElementById('refdlg');
+ if(!d){d=document.createElement('dialog');d.id='refdlg';d.className='refdlg';
+  d.innerHTML='<div class="refh"><b>いつでも早見表</b><button type="button" class="cb" onclick="document.getElementById(\'refdlg\').close()">問題に戻る</button></div><input type="search" class="refq" placeholder="例：mod、商、スタック、DKIM" aria-label="早見表を探す"><div class="refb"></div>';
+  document.body.appendChild(d);const inp=d.querySelector('.refq');inp.oninput=()=>refFill(d,inp.value)}
+ refFill(d,'');d.querySelector('.refq').value='';if(d.showModal)d.showModal();else d.setAttribute('open','')}
+function refFill(d,qv){const k=qv.trim().toLowerCase();const hit=s=>!k||s.toLowerCase().includes(k);
+ const rows=CHEAT_ROWS.filter(r=>hit(r[0]+r[1]));const gl=GLOSSB.filter(r=>hit(r[0]+r[1]+r[2]));
+ d.querySelector('.refb').innerHTML=(rows.length?'<div class="refs">擬似言語の書き方</div>'+rows.map(r=>'<div class="refr"><code>'+esc(r[0])+'</code><span>'+esc(r[1])+'</span></div>').join(''):'')+
+  (gl.length?'<div class="refs">用語</div>'+gl.slice(0,k?60:25).map(r=>'<div class="refr"><b>'+esc(r[0])+'</b><span>'+(r[1]?esc(r[1])+'：':'')+esc(r[2])+'</span></div>').join('')+(!k&&gl.length>25?'<p class="small muted">上の検索窓で絞りこめます(全'+gl.length+'語)。</p>':''):'')+
+  (!rows.length&&!gl.length?'<p class="small muted">見つかりませんでした。別の言葉で探してみてください。</p>':'')}
+function refFab(show){let b=document.getElementById('reffab');if(!b){b=document.createElement('button');b.id='reffab';b.type='button';b.className='reffab';b.textContent='📘 早見表';b.onclick=refOpen;document.body.appendChild(b)}b.hidden=!show}
+
 function route(){
- stopTimer();stopMock();keyHandler=null;window.scrollTo(0,0);document.documentElement.style.removeProperty('--uc');
+ refFab(false);stopTimer();stopMock();keyHandler=null;window.scrollTo(0,0);document.documentElement.style.removeProperty('--uc');
  const h=(location.hash||'').slice(1)||'home';
- const TABMAP={home:'home',zukan:'zukan',yougo:'zukan',cheat:'zukan',guide:'zukan',moshi:'moshi',kiroku:'kiroku'};
- setTabs(h.startsWith('z-')?'zukan':TABMAP[h]!==undefined?TABMAP[h]:(LESSONS[h]||h.startsWith('quiz-')||['drill','review','daily','practice','patterns','wrongs','sheet','survival'].includes(h)||/^(practice|pat|redo)-/.test(h)?null:'home'));
+ const TABMAP={home:'home',zukan:'zukan',yougo:'zukan',cheat:'zukan',guide:'zukan',diff:'zukan',moshi:'moshi',kiroku:'kiroku'};
+ setTabs(h.startsWith('z-')?'zukan':TABMAP[h]!==undefined?TABMAP[h]:(LESSONS[h]||h.startsWith('quiz-')||['drill','review','daily','practice','patterns','wrongs','sheet','survival'].includes(h)||/^(practice|pat|redo|diff)-/.test(h)?null:'home'));
  if(LESSONS[h])return viewLesson(h);
  if(h.startsWith('quiz-')&&LESSONS[h.slice(5)]){const id=h.slice(5);const l=LESSONS[id];return runQuiz(l.quiz,{title:l.title,small:'確認問題',lessonId:id,back:id})}
  if(h==='drill')return runQuiz(shuffle(Object.values(BANK).filter(q=>isMain(q))).slice(0,10),{title:'実戦ドリル',small:'ランダム10問'});
@@ -4528,6 +4617,8 @@ function route(){
  if(h==='patterns')return viewPatterns();
  if(h==='wrongs')return viewWrongs();
  if(h==='sheet')return viewSheet();
+ if(h==='diff')return viewDiff();
+ if(h.startsWith('diff-')){const g=DIFF_GROUPS.find(x=>x.id===h.slice(5));if(g)return runQuiz(shuffle(g.items.map((_,k)=>BANK['f-'+g.id+'-'+k])),{title:g.label,small:'見分けクイズ',back:'diff'})}
  if(h==='survival')return runQuiz(shuffle(Object.values(BANK).filter(isMain)),{title:'連続正解チャレンジ',small:'1問でも間違えたら終わり',back:'practice',survival:true});
  if(h.startsWith('pat-')){const pid=h.slice(4),pp=PATS.find(x=>x.id===pid);if(pp)return runQuiz(patSet(pid),{title:pp.name,small:'よく出る問題形式',back:'patterns'})}
  if(h.startsWith('redo-')){const q=BANK[h.slice(5)];if(q)return runQuiz([q],{title:'解き直し',small:'間違えた問題',back:'wrongs'})}
