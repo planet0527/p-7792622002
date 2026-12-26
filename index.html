@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="googlebot" content="noindex, nofollow">
-<meta name="description" content="擬似言語のプログラムが1行ずつ動く図で、トレースのやり方が身につく無料の学習アプリ。問題163問(手順つき解説)・図解ずかん76枚・用語辞典175語・模擬試験つき。登録不要・スマホ対応。">
+<meta name="description" content="擬似言語のプログラムが1行ずつ動く図で、トレースのやり方が身につく無料の学習アプリ。問題206問(空欄穴埋め・手順つき解説)＋用語チェック166問・図解ずかん76枚・用語辞典175語・模擬試験つき。登録不要・スマホ対応。">
 <meta name="theme-color" content="#2b59c3">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="科目B ゼロから">
 <meta property="og:title" content="科目B、ゼロから。｜基本情報技術者試験 科目B対策アプリ">
-<meta property="og:description" content="擬似言語のプログラムが1行ずつ動く図で、トレースのやり方が身につく無料の学習アプリ。問題163問(手順つき解説)・図解ずかん76枚・用語辞典175語・模擬試験つき。登録不要・スマホ対応。">
+<meta property="og:description" content="擬似言語のプログラムが1行ずつ動く図で、トレースのやり方が身につく無料の学習アプリ。問題206問(空欄穴埋め・手順つき解説)＋用語チェック166問・図解ずかん76枚・用語辞典175語・模擬試験つき。登録不要・スマホ対応。">
 <meta property="og:url" content="https://planet0527.github.io/p-7792622002/">
 <meta property="og:image" content="https://planet0527.github.io/p-7792622002/og.png">
 <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="科目B、ゼロから。｜基本情報技術者試験 科目B対策アプリ">
-<meta name="twitter:description" content="擬似言語のプログラムが1行ずつ動く図で、トレースのやり方が身につく無料の学習アプリ。問題163問(手順つき解説)・図解ずかん76枚・用語辞典175語・模擬試験つき。登録不要・スマホ対応。">
+<meta name="twitter:description" content="擬似言語のプログラムが1行ずつ動く図で、トレースのやり方が身につく無料の学習アプリ。問題206問(空欄穴埋め・手順つき解説)＋用語チェック166問・図解ずかん76枚・用語辞典175語・模擬試験つき。登録不要・スマホ対応。">
 <meta name="twitter:image" content="https://planet0527.github.io/p-7792622002/og.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="科目B">
@@ -737,6 +737,21 @@ h1,h2,h3,.top .tt b,.result .big,.ks b,.fact b,.zc h3,.sh,.zh,.guide h2,.stat .v
 .hintw{margin:-4px 0 10px}.hintb{border:0;background:none;color:var(--acc);font-weight:700;font-size:13.5px;padding:4px 0;cursor:pointer}.hintx{padding:8px 12px;border-radius:10px;background:#fff8d6;border:1px solid #f0d77a;font-size:14px}
 .top .in{padding-top:calc(10px + env(safe-area-inset-top))}
 .wrap{padding-left:calc(16px + env(safe-area-inset-left));padding-right:calc(16px + env(safe-area-inset-right))}
+
+.dunno{display:block;margin:10px auto 0;border:1.5px dashed var(--line);background:none;color:var(--mute);border-radius:10px;padding:8px 14px;font-size:13.5px;font-weight:700;cursor:pointer}
+.xpick{margin:10px 0;padding:10px 12px;border-radius:12px;background:var(--ngSoft);border:1.5px solid var(--ng);line-height:1.6;overflow-wrap:anywhere}.xpick b{display:block;color:var(--ng);font-size:13px;margin-bottom:2px}
+.mtag{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}.mtl{font-size:12.5px;font-weight:800;color:var(--mute);margin-bottom:6px}
+.mchips{display:flex;flex-wrap:wrap;gap:6px}.mchip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 10px;font-size:12.5px;font-weight:700;cursor:pointer}.mchip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.madv{margin-top:8px;font-size:13.5px;line-height:1.6}.madv:empty{display:none}
+.mrow{display:grid;grid-template-columns:1fr 34% 2em;gap:8px;align-items:center;font-size:13px;margin:6px 0}.mrow i{height:8px;border-radius:9px;background:var(--line);overflow:hidden}.mrow em{display:block;height:100%;background:var(--ng)}.mrow b{text-align:right}
+.wbanner{display:flex;align-items:center;gap:10px;width:100%;margin:10px 0 4px;padding:10px 12px;border-radius:14px;border:2px solid var(--ng);background:var(--ngSoft);color:var(--ink);text-align:left;cursor:pointer}
+.wbanner .wx{width:28px;height:28px;border-radius:50%;background:var(--ng);color:#fff;display:grid;place-items:center;font-weight:900;flex:0 0 auto}.wbanner span:nth-child(2){flex:1}.wbanner b{display:block}.wbanner small{color:var(--mute)}
+.wgo{flex:0 0 auto;font-weight:800;color:var(--acc);font-size:13px}
+.wlist{display:grid;gap:8px;margin-top:10px}.wi{display:grid;grid-template-columns:1fr auto;gap:2px 10px;text-align:left;padding:10px 12px;border-radius:12px;border:2px solid var(--line);border-left:5px solid var(--ng);background:var(--card);color:var(--ink);cursor:pointer}
+.wi .wq{font-weight:700;line-height:1.5;overflow-wrap:anywhere}.wi small{grid-column:1;color:var(--mute)}.wi .wgo{grid-row:1/3;grid-column:2;align-self:center}
+.patlink{display:grid;grid-template-columns:auto 1fr;gap:0 10px;align-items:center;text-align:left;padding:12px 14px;border-radius:16px;border:2px dashed var(--acc);background:var(--accSoft);color:var(--ink);cursor:pointer}.patlink span{grid-row:1/3;font-size:22px}.patlink small{color:var(--mute)}
+.patc{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:10px 14px;margin:0 0 10px}.patc summary{display:flex;gap:10px;align-items:center;cursor:pointer;list-style:none}.patc summary::-webkit-details-marker{display:none}
+.patc .pic{font-size:22px}.pn2 b{display:block}.pn2 small{color:var(--mute)}.pask{margin:10px 0 6px;padding:8px 10px;border-radius:10px;background:var(--bg);font-size:13.5px}.ptips{margin:0;padding-left:1.3em;line-height:1.7;font-size:14px}.ptips li{margin:3px 0}
 </style>
 </head>
 <body>
@@ -2339,11 +2354,222 @@ endfor`,c:['{1, 3, 0, 1}','{3, 1, 0, 1}','{0, 3, 0, 1}','{1, 2, 1, 1}'],p:'値�
 {id:'x-s20',u:4,cat:'sec',q:'電子証明書が、有効期限内でも途中で取り消されていないかを確認するために使うものは？',c:['CRL(証明書失効リスト)','SPF','WAF','NTP'],p:'秘密鍵が漏れたときなどは、有効期限内でも証明書が失効(取り消し)される。',steps:['失効した証明書の一覧を認証局が公開している','それが CRL(OCSP で問い合わせる方法もある)'],trap:'期限内なら必ず有効、と考えるミス。',e:'証明書の検証では、署名・期限・失効の3つを確かめる。'}
 ];
 
+/* ---------- 追加問題 第2弾：本番に多い「空欄穴埋め」と事例問題(選択肢ごとの「なぜ違う」つき) ---------- */
+const QY=[
+/* ===== 空欄穴埋め・擬似言語(u:1) ===== */
+{id:'y-b1',u:1,pat:'blank',q:'配列 a の要素の合計を求める。［ a ］に入れるものは？',code:`整数型: s ← 0
+for (i を 1 から aの要素数 まで 1 ずつ増やす)
+  s ← ［ a ］
+endfor`,c:['s + a[i]','s + i','a[i]','s × a[i]'],p:'s は「ここまでの合計」。毎回、今の要素を足して s に戻す。',steps:['合計の型：s ← s + (足したいもの)','足したいのは i 番目の要素 a[i]','よって s + a[i]'],trap:'s + i は「番号」を足してしまう。値と番号を取り違えない。',e:'合計は「s ← s + 要素」。',w:{'s + i':'要素の番号 1, 2, 3… を足すことになる。','a[i]':'毎回上書きされ、最後の要素だけが残る。','s × a[i]':'掛け算なので積になる。しかも s の初期値 0 だと常に 0。'}},
+{id:'y-b2',u:1,pat:'blank',q:'配列 a の最大値を mx に求める。［ a ］に入れるものは？',code:`整数型: mx ← a[1]
+for (i を 2 から aの要素数 まで 1 ずつ増やす)
+  if (a[i] ［ a ］ mx)
+    mx ← a[i]
+  endif
+endfor`,c:['>','<','=','≠'],p:'「今までの最大より大きい値が来たら入れ替える」。',steps:['mx は「ここまでの最大値」','a[i] が mx より大きいときだけ更新する','よって a[i] > mx'],trap:'< にすると最小値を求めるプログラムになる。',e:'最大値は >、最小値は <。',w:{'<':'小さい値で更新するので、最小値になる。','=':'同じ値のときしか更新しないので、mx は a[1] のまま。','≠':'違う値が来るたびに更新され、最後の値に近いものが残る。'}},
+{id:'y-b3',u:1,pat:'blank',q:'配列 a の中の偶数の個数を c に数える。［ a ］に入れるものは？',code:`整数型: c ← 0
+for (i を 1 から aの要素数 まで 1 ずつ増やす)
+  if (［ a ］)
+    c ← c + 1
+  endif
+endfor`,c:['a[i] mod 2 = 0','i mod 2 = 0','a[i] mod 2 = 1','a[i] ÷ 2 の商 = 0'],p:'偶数＝2 で割った余りが 0。調べるのは値 a[i]。',steps:['偶数の判定は「x mod 2 = 0」','x にあたるのは要素の値 a[i]'],trap:'i mod 2 = 0 は「偶数番目」を数えてしまう。',e:'値を調べるときは a[i]、位置を調べるときは i。',w:{'i mod 2 = 0':'2, 4, 6… 番目の要素を数えることになる(値は関係ない)。','a[i] mod 2 = 1':'奇数を数えてしまう。','a[i] ÷ 2 の商 = 0':'商が 0 になるのは 0 と 1 だけ。偶数の判定ではない。'}},
+{id:'y-b4',u:1,pat:'blank',q:'要素数 n の配列 a を逆順に並べ替える。［ a ］に入れるものは？',code:`for (i を 1 から n ÷ 2 の商 まで 1 ずつ増やす)
+  t ← a[i]
+  a[i] ← a[［ a ］]
+  a[n − i + 1] ← t
+endfor`,c:['n − i + 1','n − i','i + 1','n + i − 1'],p:'i 番目と「後ろから i 番目」を入れ替える。後ろから i 番目は n − i + 1。',steps:['i = 1 のとき相手は n 番目 → n − 1 + 1 = n','i = 2 のとき相手は n − 1 番目 → n − 2 + 1 = n − 1','次の行の a[n − i + 1] ← t とも一致する'],trap:'n − i だと i = 1 で n − 1 番目になり、1つずれる。',e:'入れ替える相手の番号は、3行目と4行目で同じになる。',w:{'n − i':'i = 1 で相手が n − 1 番目になり、最後の要素が入れ替わらない。','i + 1':'隣と入れ替えるだけで、逆順にならない。','n + i − 1':'i = 2 で n + 1 番目になり、配列の外を指す。'}},
+{id:'y-b5',u:1,pat:'blank',q:'10進数 n(1以上)を2進数の文字列にする。［ a ］に入れるものは？',code:`文字列型: b ← ""
+while (n > 0)
+  b ← (n mod 2 を文字にしたもの) + b
+  n ← ［ a ］
+endwhile`,c:['n ÷ 2 の商','n mod 2','n − 2','n ÷ 10 の商'],p:'2 で割った余りを1桁ずつ取り、商で次へ進む(わり算の筆算と同じ)。',steps:['余り n mod 2 が、いちばん下の桁','次の桁を調べるために、n を 2 で割った商にする','n が 0 になったら終わり'],trap:'n mod 2 にすると 0 か 1 になり、すぐ終わるか無限ループになる。',e:'基数変換は「余りを取って、商で進む」。',w:{'n mod 2':'n が 1 なら 1 のまま変わらず無限ループ、0 ならすぐ終わる。','n − 2':'余りの桁の意味が崩れる。2進数にならない。','n ÷ 10 の商':'10進数の桁を取る処理になってしまう。'}},
+{id:'y-b6',u:1,pat:'blank',q:'うるう年なら true を返す。［ a ］に入れるものは？\n(4 で割り切れる年はうるう年。ただし 100 で割り切れる年は除く。400 で割り切れる年はうるう年)',code:`○論理型: isLeap(整数型: y)
+  return (y mod 4 = 0 and y mod 100 ≠ 0) or ［ a ］`,c:['y mod 400 = 0','y mod 400 ≠ 0','y mod 100 = 0','y mod 4 ≠ 0'],p:'左側で「4 の倍数で 100 の倍数でない」年を拾った。拾い残しは 400 の倍数。',steps:['2000 年：左側は 100 の倍数なので偽','でも 400 の倍数なのでうるう年 → 右側で真にしたい','よって y mod 400 = 0'],trap:'y mod 100 = 0 にすると 1900 年もうるう年になってしまう。',e:'例外の例外を or で足している。',w:{'y mod 400 ≠ 0':'ほとんどの年が真になり、2023 年もうるう年になる。','y mod 100 = 0':'1900 年(うるう年でない)も真になる。','y mod 4 ≠ 0':'4 で割り切れない年をうるう年にしてしまう。'}},
+{id:'y-b7',u:1,pat:'blank',q:'点数 s が 80 以上なら "A"、60 以上 80 未満なら "B"、それ以外は "C" を返す。［ a ］に入れるものは？',code:`if (s ≥ 80)
+  return "A"
+elseif (［ a ］)
+  return "B"
+else
+  return "C"
+endif`,c:['s ≥ 60','s < 80','s > 80','s ≥ 60 and s ≥ 80'],p:'elseif に来る時点で「80 未満」は確定している。',steps:['上の if が偽 → s < 80 はもう決まっている','残りの条件「60 以上」だけ書けばよい'],trap:'s < 80 を書くと、50 点も "B" になる。',e:'if 〜 elseif は上から順に判定するので、前の条件の否定は書かなくてよい。',w:{'s < 80':'60 未満も含むので、50 点が "B" になる。','s > 80':'ここに来るのは 80 未満だけなので、常に偽。"B" が出ない。','s ≥ 60 and s ≥ 80':'ここでは s ≥ 80 は偽なので常に偽。'}},
+{id:'y-b8',u:1,pat:'blank',q:'二次元配列 m(3行×3列)の各行の合計を r[i] に求める。［ a ］に入れるものは？',code:`for (i を 1 から 3 まで 1 ずつ増やす)
+  r[i] ← 0
+  for (j を 1 から 3 まで 1 ずつ増やす)
+    r[i] ← r[i] + m[i, ［ a ］]
+  endfor
+endfor`,c:['j','i','i + j','1'],p:'行 i を固定して、列を 1, 2, 3 と動かす。列を動かす変数は j。',steps:['m[行, 列] の形','行は外側の i、列は内側の j','よって m[i, j]'],trap:'m[i, i] だと同じ要素(対角線)を3回足してしまう。',e:'外側ループ＝行、内側ループ＝列 のことが多い。',w:{'i':'m[i, i] を3回足すことになる。','i + j':'列番号が 2〜6 になり、表の外を指す。','1':'1列目だけを3回足すことになる。'}},
+{id:'y-b9',u:1,pat:'blank',q:'行列 m(2行×3列)を転置して t(3行×2列)を作る。［ a ］に入れるものは？',code:`for (i を 1 から 2 まで 1 ずつ増やす)
+  for (j を 1 から 3 まで 1 ずつ増やす)
+    t[j, i] ← ［ a ］
+  endfor
+endfor`,c:['m[i, j]','m[j, i]','t[i, j]','m[i, i]'],p:'転置は「行と列を入れかえる」。t の j 行 i 列には、m の i 行 j 列が入る。',steps:['左辺が t[j, i] なので、右辺は行と列を逆にした m[i, j]','m[j, i] は j が 3 のとき m の 3 行目(存在しない)を指す'],trap:'左右を両方入れかえて m[j, i] にすると、元に戻ってしまう。',e:'転置：t[j, i] ← m[i, j]。',w:{'m[j, i]':'m は2行しかないので、j = 3 で範囲外。','t[i, j]':'作っている途中の t を読むことになり、値が入らない。','m[i, i]':'対角の要素しか使わない。'}},
+{id:'y-b10',u:1,pat:'blank',q:'フィボナッチ数を順に求める。［ a ］に入れるものは？(a ← 1、b ← 1 から始める)',code:`for (k を 1 から 5 まで 1 ずつ増やす)
+  c ← a + b
+  a ← b
+  b ← ［ a ］
+endfor`,c:['c','a','a + b','c + b'],p:'「前の2つを足したもの」を c に作り、1つずつ後ろへずらす。',steps:['新しい数 c ← a + b','古い b を a へ(a ← b)','新しい数 c を b へ(b ← c)'],trap:'a + b と書くと、a はもう b に変わっているので 2b になる。',e:'値を入れかえるときは、上書きされる前に別の変数へ逃がす。',w:{'a':'a はすでに b と同じ値。b が変わらなくなる。','a + b':'a ← b の後なので、b + b(2倍)になる。','c + b':'1つ先の数を飛ばしてしまう。'}},
+{id:'y-b11',u:1,pat:'blank',q:'配列 a で最大値が最初に現れる位置を m に求める。［ a ］に入れるものは？',code:`整数型: m ← 1
+for (i を 2 から aの要素数 まで 1 ずつ増やす)
+  if (a[i] > a[m])
+    m ← ［ a ］
+  endif
+endfor`,c:['i','a[i]','m + 1','i − 1'],p:'m には「位置(番号)」を入れる。値ではない。',steps:['比較の相手が a[m] なので、m は位置','大きいものを見つけた位置は i'],trap:'a[i] を入れると、m に値が入って a[m] が別の場所を指してしまう。',e:'最大値そのものではなく位置を覚えておく型。',w:{'a[i]':'m に値が入るので、次の a[m] がおかしな位置を指す。','m + 1':'見つけた位置ではなく、1つ隣にずれるだけ。','i − 1':'1つ手前の位置になってしまう。'}},
+{id:'y-b12',u:1,pat:'blank',q:'1 から n までの和を再帰で求める。［ a ］に入れるものは？',code:`○整数型: sum(整数型: n)
+  if (n = 1)
+    return 1
+  endif
+  return ［ a ］`,c:['n + sum(n − 1)','sum(n − 1)','n + sum(n)','n × sum(n − 1)'],p:'「n までの和 ＝ n ＋ (n − 1 までの和)」と1つ小さい問題に任せる。',steps:['sum(3) = 3 + sum(2)','sum(2) = 2 + sum(1) = 2 + 1','合計 6'],trap:'sum(n) のままだと、同じ呼び出しを無限に繰り返す。',e:'再帰は「1つ小さい問題＋自分の分」と、止まる条件の2つで作る。',w:{'sum(n − 1)':'自分の分 n を足していないので、いつも 1 になる。','n + sum(n)':'n が小さくならないので終わらない。','n × sum(n − 1)':'掛け算なので階乗(n!)に近いものになる。'}},
+/* ===== 空欄穴埋め・アルゴリズム(u:2) ===== */
+{id:'y-b13',u:2,pat:'blank',q:'二分探索で、探す値 x が a[mid] より大きいとき。［ a ］に入れるものは？',code:`while (low ≤ high)
+  mid ← (low + high) ÷ 2 の商
+  if (a[mid] = x)
+    return mid
+  elseif (a[mid] < x)
+    ［ a ］
+  else
+    high ← mid − 1
+  endif
+endwhile
+return −1`,c:['low ← mid + 1','low ← mid','high ← mid + 1','high ← mid − 1'],p:'a[mid] < x なら、x は mid より右にある。mid 自身はもう調べた。',steps:['右半分を残したい → 左端 low を動かす','mid は x でないとわかったので、mid + 1 から'],trap:'low ← mid にすると、low と high が隣どうしのときに止まらなくなることがある。',e:'見た場所 mid は次の範囲に入れない。',w:{'low ← mid':'範囲が縮まらないことがあり、無限ループになる。','high ← mid + 1':'右端を動かすと、左半分を残すことになる(しかも広がる)。','high ← mid − 1':'左半分を残すことになり、x を通りすぎる。'}},
+{id:'y-b14',u:2,pat:'blank',q:'バブルソート。外側ループで i を n から 2 まで減らすとき、内側ループの［ a ］に入れるものは？',code:`for (i を n から 2 まで 1 ずつ減らす)
+  for (j を 1 から ［ a ］ まで 1 ずつ増やす)
+    if (a[j] > a[j + 1])
+      a[j] と a[j + 1] を入れかえる
+    endif
+  endfor
+endfor`,c:['i − 1','i','n','i + 1'],p:'a[j + 1] まで使うので、j の最後は「調べる範囲の右端 − 1」。',steps:['1回目(i = n)：a[1]〜a[n] を調べる → j は n − 1 まで','i 番目より右は、もう並べ終わっている','よって j は i − 1 まで'],trap:'i にすると a[i + 1] を見て、範囲外や並べ終わった部分まで比べてしまう。',e:'隣と比べるループは「右端 − 1」まで。',w:{'i':'i = n のとき a[n + 1] を参照して範囲外になる。','n':'毎回 a[n + 1] まで見ようとして範囲外になる。','i + 1':'i = n のとき a[n + 2] まで参照して範囲外になる。'}},
+{id:'y-b15',u:2,pat:'blank',q:'挿入ソート。x より大きい値を右へずらす。［ a ］に入れるものは？',code:`for (i を 2 から n まで 1 ずつ増やす)
+  x ← a[i]
+  j ← i − 1
+  while (j ≥ 1 and ［ a ］)
+    a[j + 1] ← a[j]
+    j ← j − 1
+  endwhile
+  a[j + 1] ← x
+endfor`,c:['a[j] > x','a[j] < x','a[j + 1] > x','j > x'],p:'左側の並んだ部分で、x より大きいものだけを右へ動かす。',steps:['x を入れる場所を左へ探していく','a[j] が x より大きければ、a[j] を右へ1つずらす','x 以下が見つかったら、その右に x を入れる'],trap:'a[j] < x にすると降順(大きい順)になる。',e:'昇順なら「a[j] > x の間ずらす」。',w:{'a[j] < x':'小さいものをずらすので、大きい順に並ぶ。','a[j + 1] > x':'a[j + 1] はずらした後の値で、比べる相手がずれる。','j > x':'番号 j と値 x を比べていて意味がない。'}},
+{id:'y-b16',u:2,pat:'blank',q:'整列済みの配列 a と b を併合して c を作る。［ a ］に入れるものは？',code:`while (i ≤ aの要素数 and j ≤ bの要素数)
+  if (a[i] ≤ b[j])
+    c の末尾に a[i] を追加する
+    i ← i + 1
+  else
+    c の末尾に b[j] を追加する
+    ［ a ］
+  endif
+endwhile`,c:['j ← j + 1','i ← i + 1','j ← j − 1','i ← i − 1'],p:'使ったほうの番号だけを1つ進める。',steps:['else 側で使ったのは b[j]','だから b の番号 j を進める'],trap:'i を進めると、使っていない a の要素を飛ばしてしまう。',e:'マージは「小さいほうを取って、取ったほうを進める」。',w:{'i ← i + 1':'使っていない a[i] を飛ばし、b[j] は何度も追加される。','j ← j − 1':'前に戻ってしまい、同じ要素を何度も追加する。','i ← i − 1':'a の番号が戻ってしまう。'}},
+{id:'y-b17',u:2,pat:'blank',q:'ユークリッドの互除法で最大公約数を求める。［ a ］に入れるものは？',code:`while (b ≠ 0)
+  r ← a mod b
+  a ← b
+  b ← ［ a ］
+endwhile
+return a`,c:['r','a','a mod b','b mod r'],p:'(a, b) を (b, a mod b) に置きかえていく。余りは先に r に取ってある。',steps:['r ← a mod b で余りを保存','a ← b で b を左へ','b ← r で余りを右へ'],trap:'a mod b と書くと、a はもう b に変わっているので b mod b = 0 になってしまう。',e:'上書きする前の値は、別の変数に取っておく。',w:{'a':'a ← b の直後なので b と同じ値。b が変わらず無限ループ。','a mod b':'a はもう b なので b mod b = 0 になり、すぐ終わってしまう。','b mod r':'r が 0 のとき 0 で割ることになる。'}},
+{id:'y-b18',u:2,pat:'blank',q:'配列 a(要素数 n)から、和が k になる2つの要素の組を、重複なく数える。［ a ］に入れるものは？',code:`整数型: c ← 0
+for (i を 1 から n − 1 まで 1 ずつ増やす)
+  for (j を ［ a ］ から n まで 1 ずつ増やす)
+    if (a[i] + a[j] = k)
+      c ← c + 1
+    endif
+  endfor
+endfor`,c:['i + 1','1','i','i − 1'],p:'j は i より後ろだけ見れば、同じ組を2回数えない。',steps:['(1, 2) を数えたら、(2, 1) は数えたくない','自分自身(i と i)も組にしない','だから j は i + 1 から'],trap:'1 から始めると、同じ組を2回、さらに自分自身との組まで数える。',e:'ペアを重複なく数える定番：j を i + 1 から。',w:{'1':'(1, 2) と (2, 1) を両方数え、自分自身との組も数える。','i':'自分自身との組(a[i] + a[i])も数えてしまう。','i − 1':'1つ前の要素と、さらに自分自身まで数える。'}},
+{id:'y-b19',u:2,pat:'blank',q:'累積和 s(s[0] = 0、s[i] = s[i − 1] + a[i])を使って、a[l] から a[r] までの和を求める。［ a ］に入れるものは？',code:`return ［ a ］`,c:['s[r] − s[l − 1]','s[r] − s[l]','s[r] + s[l − 1]','s[r − 1] − s[l]'],p:'s[r] は「1〜r の和」、s[l − 1] は「1〜l − 1 の和」。引けば l〜r が残る。',steps:['例：a = {3, 1, 4, 1, 5}、l = 2、r = 4','s = {0, 3, 4, 8, 9, 14}(s[0] から)','s[4] − s[1] = 9 − 3 = 6 = 1 + 4 + 1'],trap:'s[r] − s[l] だと a[l] まで引いてしまい、1つ足りない。',e:'区間の和は「右端までの和 − 左端の1つ前までの和」。',w:{'s[r] − s[l]':'a[l] も引いてしまう。例では 9 − 4 = 5 になる。','s[r] + s[l − 1]':'引くのではなく足しているので大きすぎる。','s[r − 1] − s[l]':'両端の a[l] と a[r] が抜ける。'}},
+{id:'y-b20',u:2,pat:'blank',q:'「答えで二分探索」。check(x) は x 以下なら真、x を超えると偽になる(真 → 偽 と1回だけ切りかわる)。lo は常に真、hi は常に偽の値を持つ。［ a ］に入れるものは？',code:`while (hi − lo > 1)
+  mid ← (lo + hi) ÷ 2 の商
+  if (check(mid))
+    ［ a ］
+  else
+    hi ← mid
+  endif
+endwhile
+return lo`,c:['lo ← mid','lo ← mid + 1','hi ← mid','hi ← mid − 1'],p:'約束「lo は真、hi は偽」を守るように動かす。',steps:['check(mid) が真 → mid は「真の側」','真の側を指す lo を mid にする','最後に hi = lo + 1 になり、lo が「真の最大」'],trap:'lo ← mid + 1 にすると、mid + 1 が偽のときに約束が崩れる。',e:'答えで二分探索は「lo は OK、hi は NG」を守るだけ。',w:{'lo ← mid + 1':'mid + 1 が偽かもしれず、「lo は真」の約束が崩れる。','hi ← mid':'真の値を hi に入れると「hi は偽」の約束が崩れる。','hi ← mid − 1':'真の側を消してしまい、答えを見失う。'}},
+{id:'y-b21',u:2,pat:'blank',q:'素数かどうかを判定する。約数を2から順に調べ、k × k が n を超えたらやめる。［ a ］に入れるものは？',code:`k ← 2
+while (［ a ］)
+  if (n mod k = 0)
+    return false
+  endif
+  k ← k + 1
+endwhile
+return true`,c:['k × k ≤ n','k ≤ n','k × k < n','k × k > n'],p:'n = a × b なら、a か b のどちらかは √n 以下。だから k × k ≤ n まで調べれば足りる。',steps:['n = 49 のとき、7 × 7 = 49 なので k = 7 まで調べたい','k × k < n だと 49 < 49 が偽で、7 を調べずに true になる','よって k × k ≤ n'],trap:'< と ≤ の違いで、平方数(25, 49 …)を素数と判定してしまう。',e:'境目(ちょうど等しい場合)を具体的な数で確かめる。',w:{'k ≤ n':'k = n のとき n mod n = 0 で、素数も false になる。','k × k < n':'49 などの平方数で 7 を調べず、素数と判定してしまう。','k × k > n':'最初から偽になり、何も調べずに true を返す。'}},
+/* ===== 空欄穴埋め・データ構造(u:3) ===== */
+{id:'y-b22',u:3,pat:'blank',q:'配列 stack と top(最上段の位置、空なら 0)でスタックを作る。pop の［ a ］に入れるものは？',code:`○整数型: pop()
+  整数型: v ← stack[top]
+  ［ a ］
+  return v`,c:['top ← top − 1','top ← top + 1','stack[top] ← 0','top ← 1'],p:'取り出したら、最上段の位置を1つ下げる。',steps:['v に最上段の値を取る','top を1つ減らして、次の最上段を指す'],trap:'top を増やすと push と同じ動きになる。',e:'push は「top を増やして入れる」、pop は「取ってから top を減らす」。',w:{'top ← top + 1':'上へ動くので、次の pop で何も入っていない場所を読む。','stack[top] ← 0':'値は消えるが top が動かず、同じ場所を何度も読む。','top ← 1':'途中の要素を飛ばして、いちばん下に戻ってしまう。'}},
+{id:'y-b23',u:3,pat:'blank',q:'要素数 N の配列で環状キューを作る。tail(次に入れる位置、1〜N)の［ a ］に入れるものは？',code:`○enqueue(整数型: x)
+  q[tail] ← x
+  tail ← ［ a ］`,c:['(tail mod N) + 1','tail + 1','(tail + 1) mod N','tail mod N'],p:'N の次は 1 に戻りたい。1〜N を循環させるのは (tail mod N) + 1。',steps:['tail = 1 → 2、…、tail = N − 1 → N','tail = N → (N mod N) + 1 = 1 に戻る'],trap:'(tail + 1) mod N だと、tail = N − 1 のとき 0 になり、0番目(存在しない)を指す。',e:'1始まりの循環は (x mod N) + 1。',w:{'tail + 1':'N の次が N + 1 になり、配列の外にはみ出す。','(tail + 1) mod N':'tail = N − 1 のとき 0 になる(1始まりの配列に 0 番はない)。','tail mod N':'1 → 1 と動かないことがある。N のとき 0 になる。'}},
+{id:'y-b24',u:3,pat:'blank',q:'単方向リストをたどって、全要素の値を出力する。［ a ］に入れるものは？',code:`p ← listHead
+while (p ≠ 未定義)
+  p.val を出力する
+  p ← ［ a ］
+endwhile`,c:['p.next','p + 1','next','p.val'],p:'次の要素の場所は、今の要素のメンバ next に入っている。',steps:['p.val で値を出す','p.next で次の要素へ移る','最後の要素の next は未定義 → ループが終わる'],trap:'p + 1 は配列の考え方。リストは並び順と保存場所が一致しない。',e:'リストのたどり方：p ← p.next。',w:{'p + 1':'リストは場所が連続しているとは限らない。','next':'どの要素の next かがない(p.next と書く)。','p.val':'値を入れても次の要素にはならない。'}},
+{id:'y-b25',u:3,pat:'blank',q:'単方向リストで、要素 p の直後に新しい要素 n を挿入する。［ a ］に入れるものは？(2行の順番が大事)',code:`n.next ← ［ a ］
+p.next ← n`,c:['p.next','n','p','未定義'],p:'先に「n の次」を、p の今の次につないでおく。そうしないと後ろが切れる。',steps:['p → A を、p → n → A にしたい','まず n.next ← p.next(n の次を A に)','それから p.next ← n'],trap:'先に p.next ← n をすると、A への道がなくなる。順番が逆だと失敗。',e:'挿入は「新しいほうを先につなぐ」。',w:{'n':'n の次が n 自身になり、輪(無限ループ)ができる。','p':'p → n → p と輪になる。','未定義':'n のあとが切れて、元の後ろの要素が全部なくなる。'}},
+{id:'y-b26',u:3,pat:'blank',q:'二分探索木に値 x を探す。［ a ］に入れるものは？',code:`p ← root
+while (p ≠ 未定義)
+  if (x = p.val)
+    return true
+  elseif (x < p.val)
+    p ← ［ a ］
+  else
+    p ← p.right
+  endif
+endwhile
+return false`,c:['p.left','p.right','root','p.next'],p:'二分探索木は「左は小さい、右は大きい」。',steps:['x が今の値より小さい → 左へ進む','大きい → 右へ進む'],trap:'左右を逆にすると、ある値も見つからなくなる。',e:'二分探索木の探索は、比べて左右どちらかへ1本ずつ進む。',w:{'p.right':'小さい値を探しに大きい側へ行ってしまう。','root':'根に戻るので無限ループになる。','p.next':'木の節には left と right しかない(next はリストの言い方)。'}},
+{id:'y-b27',u:3,pat:'blank',q:'ハッシュ表(要素番号 1〜N)にキー k を入れる。使用中なら次の位置を調べる(線形探査)。［ a ］に入れるものは？',code:`h ← (k mod N) + 1
+while (t[h] ≠ 未定義)
+  h ← ［ a ］
+endwhile
+t[h] ← k`,c:['(h mod N) + 1','h + 1','(k mod N) + 1','h mod N'],p:'1つ隣へ進み、N の次は 1 に戻る。',steps:['h = N でなければ h + 1 と同じ','h = N のときは 1 に戻る','だから (h mod N) + 1'],trap:'(k mod N) + 1 のままだと、同じ場所をずっと調べて無限ループ。',e:'線形探査も環状キューと同じ「(x mod N) + 1」。',w:{'h + 1':'h = N のとき N + 1 になり、表の外を指す。','(k mod N) + 1':'h が変わらず、同じ場所を調べ続ける。','h mod N':'h = N のとき 0 になる(0 番はない)。'}},
+/* ===== 実行結果・計算量 ===== */
+{id:'y-t1',u:1,pat:'trace',q:'出力される文字の並びは？',code:`for (i を 1 から 6 まで 1 ずつ増やす)
+  if (i mod 3 = 0)
+    "*" を出力する
+  else
+    i を出力する
+  endif
+endfor`,c:['12*45*','*12*45','123456','12*4*6'],p:'3 の倍数のときだけ * に置きかわる。',steps:['3 の倍数は 3 と 6','1, 2, *, 4, 5, * → 12*45*'],trap:'i mod 3 = 0 を「3 で割った商が 0」と読むミス。',e:'mod の条件を具体的な数で1つずつ確かめる。',w:{'*12*45':'1 は 3 の倍数ではない。','123456':'3 の倍数を * にする処理を見落としている。','12*4*6':'5 は 3 の倍数ではなく、6 は 3 の倍数。'}},
+{id:'y-t2',u:1,pat:'trace',q:'実行後の b の値は？',code:`整数型: a ← 1
+整数型: b ← 1
+while (b < 20)
+  t ← a + b
+  a ← b
+  b ← t
+endwhile`,c:['21','13','34','20'],p:'(a, b) は (1, 1) → (1, 2) → (2, 3) → … と進む。',steps:['b の変化：1 → 2 → 3 → 5 → 8 → 13 → 21','b = 21 で 21 < 20 が偽になり終了'],trap:'20 を超える直前の 13 で止めるミス。ループは条件を見る前に1回分進む。',e:'終了条件を破った値が残る。',w:{'13':'13 < 20 は真なので、もう1回まわる。','34':'21 の時点で終わる。','20':'b はフィボナッチ数しか取らない。'}},
+{id:'y-t3',u:1,pat:'trace',q:'proc(3) を呼んだとき、出力される数の並びは？',code:`○proc(整数型: n)
+  if (n = 0)
+    return
+  endif
+  n を出力する
+  proc(n − 1)
+  n を出力する`,c:['3 2 1 1 2 3','3 2 1','1 2 3 3 2 1','3 2 1 0 1 2 3'],p:'再帰呼び出しの「前」と「後」の両方で出力する。',steps:['行き：3 → 2 → 1 と出力して、proc(0) ですぐ戻る','帰り：1 → 2 → 3 と出力する'],trap:'再帰から戻ったあとの行を忘れて「3 2 1」とするミス。',e:'呼び出しの後ろにある処理は、戻ってきてから逆順に実行される。',w:{'3 2 1':'再帰から戻ったあとの「n を出力する」を見落としている。','1 2 3 3 2 1':'最初の出力は呼び出しの前なので、3 から始まる。','3 2 1 0 1 2 3':'n = 0 のときは出力する前に return する。'}},
+{id:'y-c1',u:2,pat:'count',q:'次のプログラムの計算量(要素数 n に対するおおよその処理回数)は？',code:`for (i を 1 から n まで 1 ずつ増やす)
+  for (j を 1 から i まで 1 ずつ増やす)
+    c ← c + 1
+  endfor
+endfor`,c:['O(n²)','O(n)','O(log n)','O(n log n)'],p:'回数は 1 + 2 + … + n = n(n + 1) ÷ 2。いちばん大きい項は n²。',steps:['内側は i 回ずつまわる','合計は約 n² ÷ 2','定数(÷ 2)は無視して O(n²)'],trap:'内側が n 回でないから O(n) と考えるミス。半分でも n² の仲間。',e:'二重ループはだいたい O(n²)。',w:{'O(n)':'外側だけで n 回、内側もあるので n より大きくなる。','O(log n)':'半分ずつ減る処理(二分探索など)の計算量。','O(n log n)':'マージソートなどの計算量。'}},
+{id:'y-c2',u:2,pat:'count',q:'次のプログラムの計算量は？',code:`while (n > 1)
+  n ← n ÷ 2 の商
+  c ← c + 1
+endwhile`,c:['O(log n)','O(n)','O(n²)','O(1)'],p:'1回ごとに n が半分になる。',steps:['n = 1024 なら 10 回(2¹⁰ = 1024)','回数は log₂n'],trap:'while だから O(n) と考えるミス。何回まわるかを見る。',e:'半分ずつ減らす処理は O(log n)。',w:{'O(n)':'1 ずつ減るなら O(n)。半分ずつなのでもっと少ない。','O(n²)':'二重ループの計算量。','O(1)':'n によって回数が変わるので定数ではない。'}},
+{id:'y-c3',u:2,pat:'count',q:'要素数 n の配列の各要素について、整列済み配列(要素数 n)を二分探索する。全体の計算量は？',c:['O(n log n)','O(n)','O(log n)','O(n²)'],p:'1回の二分探索は O(log n)。それを n 回くり返す。',steps:['1回あたり log n','n 回くり返すので n × log n'],trap:'線形探索を n 回なら O(n²)。二分探索なら log になる点を見落とさない。',e:'「何回 × 1回の重さ」で考える。',w:{'O(n)':'1回の探索が定数時間なら O(n) だが、二分探索は log n かかる。','O(log n)':'二分探索1回分だけの計算量。','O(n²)':'線形探索を n 回くり返したときの計算量。'}},
+/* ===== セキュリティ事例(u:4) ===== */
+{id:'y-s1',u:4,cat:'sec',pat:'case',q:'A 社の社員が、カフェの無料 Wi-Fi(店と同じ名前の SSID が2つ表示されていた)につないで社内システムにログインした。後日、その ID が不正利用された。最も効果的な再発防止策は？',c:['社外からは VPN を必ず使い、多要素認証を設定する','カフェでは Wi-Fi の電波が強いほうを選ぶよう指導する','社内システムのパスワードを毎月変更させる','Wi-Fi のパスワードが掲示されている店だけを使わせる'],p:'同じ名前の SSID は、なりすましのアクセスポイント(偽 AP)の典型。',steps:['偽 AP につなぐと、通信を盗み見られる','VPN で暗号化すれば中身は読まれない','多要素認証なら ID とパスワードを盗まれてもログインされにくい'],trap:'「電波が強いほう」は偽 AP のほうが強いこともあり、判断材料にならない。',e:'公衆 Wi-Fi では暗号化(VPN)と多要素認証。',w:{'カフェでは Wi-Fi の電波が強いほうを選ぶよう指導する':'偽 AP の電波が強いこともあり、見分けにならない。','社内システムのパスワードを毎月変更させる':'盗まれた直後の悪用は防げない。','Wi-Fi のパスワードが掲示されている店だけを使わせる':'掲示されたパスワードは誰でも知っており、偽 AP にも同じものを設定できる。'}},
+{id:'y-s2',u:4,cat:'sec',pat:'case',q:'営業担当者が、顧客情報を入れた USB メモリを電車に置き忘れた。中のファイルは暗号化されていなかった。次に同じことが起きても情報が漏れないようにする対策として、最も適切なものは？',c:['持ち出し用の記憶媒体は暗号化機能つきのものに限定し、パスワードなしでは読めないようにする','USB メモリに会社名のシールを貼る','USB メモリを紛失したら、すぐに上司に口頭で報告する決まりにする','USB メモリの容量を小さいものにする'],p:'なくすことはゼロにできない。なくしても読めないようにする。',steps:['紛失そのものを完全に防ぐのは難しい','暗号化されていれば、拾った人は中身を読めない'],trap:'「すぐ報告」は大事だが、漏えい自体は防げない。問題は「漏れないようにする対策」を聞いている。',e:'持ち出しデータは暗号化が基本。',w:{'USB メモリに会社名のシールを貼る':'かえって狙われやすくなり、中身も読める。','USB メモリを紛失したら、すぐに上司に口頭で報告する決まりにする':'報告は必要だが、中身が読まれることは防げない。','USB メモリの容量を小さいものにする':'少しでも入っていれば漏れる。'}},
+{id:'y-s3',u:4,cat:'sec',pat:'case',q:'取引先を名乗るメールに「請求書.zip」が添付され、本文に「パスワードは別メールで送ります」とあった。社員の対応として最も適切なものは？',c:['添付を開かず、取引先の既知の電話番号などで送信の有無を確かめ、情報システム部門に報告する','パスワードのメールが届くのを待ってから開く','ウイルス対策ソフトが反応しなければ開いてよい','メールに返信して「本当にあなたですか」と聞く'],p:'標的型攻撃メールは、取引先や同僚になりすます。',steps:['zip を暗号化すると、ウイルス対策ソフトが中身を調べられないことがある','確認は、メールとは別の手段・自分が知っている連絡先で','組織として共有するため報告する'],trap:'返信で確かめると、攻撃者本人が「本物です」と答えるだけ。',e:'怪しい添付は開かず、別の経路で確認して報告。',w:{'パスワードのメールが届くのを待ってから開く':'攻撃者も同じ手順でパスワードを送ってくる。','ウイルス対策ソフトが反応しなければ開いてよい':'暗号化 zip や新種のウイルスは検知できないことがある。','メールに返信して「本当にあなたですか」と聞く':'返信先は攻撃者。本物だと答えるだけ。'}},
+{id:'y-s4',u:4,cat:'sec',pat:'case',q:'開発者が、クラウドの API キーを書いたままのソースコードを公開リポジトリに push してしまった。気づいた直後に最優先で行うべきことは？',c:['その API キーを無効化(失効)し、新しいキーに切りかえる','リポジトリからキーの行を削除するコミットを追加する','リポジトリを非公開に切りかえる','チームのチャットで注意をよびかける'],p:'一度公開した秘密は、すでにコピーされたと考える。',steps:['コミット履歴やほかの人の複製に、キーは残っている','削除や非公開だけでは、すでに取られたキーは使える','だからまずキーそのものを使えなくする'],trap:'「行を削除するコミット」は履歴に残るので、キーは読める。',e:'漏れた認証情報は、消すより先に失効させる。',w:{'リポジトリからキーの行を削除するコミットを追加する':'過去のコミット履歴に残り、誰でも読める。','リポジトリを非公開に切りかえる':'公開中に取られたキーは、そのまま使える。','チームのチャットで注意をよびかける':'再発防止にはなるが、漏れたキーの悪用は止まらない。'}},
+{id:'y-s5',u:4,cat:'sec',pat:'case',q:'社員がメールの宛先に似た名前の社外の人を選んでしまい、見積書を誤送信した。誤送信を減らす仕組みとして最も効果的なものは？',c:['社外宛てのメールは、送信ボタンを押してから数分間保留し、宛先の確認画面を出す','メールの件名に必ず【社外秘】と入れる','送信したメールを毎週まとめて上司が確認する','メールの文字サイズを大きくする'],p:'人のうっかりは、送る前の「ひと呼吸」で防ぐ。',steps:['送信直後なら取り消せる時間を作る','社外の宛先を目立たせて、確認させる'],trap:'送ったあとで確認しても、誤送信そのものは防げない。',e:'送信保留・宛先確認のような仕組みで、人の確認を助ける。',w:{'メールの件名に必ず【社外秘】と入れる':'宛先の間違いは減らない。','送信したメールを毎週まとめて上司が確認する':'送ったあとなので、漏えいは防げない。','メールの文字サイズを大きくする':'宛先の確認にはつながりにくい。'}},
+{id:'y-s6',u:4,cat:'sec',pat:'case',q:'サーバが攻撃されたあと、攻撃者がそのサーバのログを消して痕跡を隠すおそれがある。ログを守る方法として最も適切なものは？',c:['ログを発生と同時に別のログ専用サーバへ転送し、書きかえできない形で保存する','ログを同じサーバの別フォルダにコピーしておく','ログを毎月1回、手作業で印刷する','ログを出さない設定にする'],p:'攻撃されたサーバの中にあるものは、全部消される前提で考える。',steps:['同じサーバにあると、乗っ取られたら一緒に消される','別のサーバへすぐ送れば、手が届かない','書きかえできない保存(追記のみ)なら改ざんもされない'],trap:'「別フォルダ」は同じサーバの中なので守れない。',e:'ログは集めて別に保管する(ログサーバ・SIEM)。',w:{'ログを同じサーバの別フォルダにコピーしておく':'同じサーバなので、乗っ取られたら一緒に消される。','ログを毎月1回、手作業で印刷する':'1か月の間に消されたら残らない。','ログを出さない設定にする':'調べる手がかりがなくなる。'}},
+{id:'y-s7',u:4,cat:'sec',pat:'case',q:'部署で1つの ID とパスワードを共有して、業務システムを使っている。不正な操作があったとき問題になることは？',c:['誰が操作したのかを特定できない(責任追跡性がない)','システムの処理速度が落ちる','パスワードが長くなりすぎる','バックアップが取れなくなる'],p:'ID は「その人である」ことを表すもの。共有すると人を区別できない。',steps:['ログには ID しか残らない','同じ ID を何人も使うと、誰の操作かわからない','対策は、1人1つの ID を発行すること'],trap:'セキュリティの3要素以外にも「責任追跡性」という考え方がある。',e:'ID の共有は禁止。1人1 ID。',w:{'システムの処理速度が落ちる':'ID の共有と処理速度は関係ない。','パスワードが長くなりすぎる':'共有してもパスワードの長さは変わらない。','バックアップが取れなくなる':'ID の共有とバックアップは関係ない。'}},
+{id:'y-s8',u:4,cat:'sec',pat:'case',q:'毎日バックアップを取っていたのに、障害のときに復元しようとしたら、バックアップファイルが壊れていて戻せなかった。防ぐために必要だったことは？',c:['定期的に、実際にバックアップから復元する訓練(リストアテスト)を行う','バックアップを取る回数を1日2回に増やす','バックアップファイルの名前に日付を入れる','バックアップを取る担当者を2人にする'],p:'バックアップは「戻せて」はじめて意味がある。',steps:['取れているかではなく、戻せるかを確かめる','実際に復元してみると、壊れていることや手順の不足に気づける'],trap:'回数を増やしても、壊れたバックアップが増えるだけのことがある。',e:'バックアップと一緒にリストアテストを計画する。',w:{'バックアップを取る回数を1日2回に増やす':'戻せるかどうかは確かめていない。','バックアップファイルの名前に日付を入れる':'整理しやすくなるだけで、中身の確認にはならない。','バックアップを取る担当者を2人にする':'取る作業は確実になるが、戻せるかは確かめていない。'}},
+{id:'y-s9',u:4,cat:'sec',pat:'case',q:'クラウドストレージで共有していたフォルダが「リンクを知っている全員」に公開されていて、社外の人も顧客リストを見られる状態だった。再発防止策として最も適切なものは？',c:['共有範囲の初期設定を「組織内のみ」にし、公開設定を定期的に点検する','フォルダ名をわかりにくい名前にする','顧客リストのファイル名を英語にする','共有リンクを社員だけに伝えるよう注意する'],p:'設定ミスは起きる前提で、初期値と点検でふせぐ。',steps:['初期設定を安全なほうにしておけば、うっかり公開されにくい','定期的に点検すれば、間違った公開に早く気づける'],trap:'「リンクを伝えなければ大丈夫」は×。リンクは転送されたり推測されたりする。',e:'クラウドの設定ミスは、初期設定と定期点検でふせぐ。',w:{'フォルダ名をわかりにくい名前にする':'公開されていれば、リンクを知った人は見られる。','顧客リストのファイル名を英語にする':'名前を変えても公開状態は変わらない。','共有リンクを社員だけに伝えるよう注意する':'リンクは転送されることがあり、公開設定のままでは防げない。'}},
+{id:'y-s10',u:4,cat:'sec',pat:'case',q:'在宅勤務用の PC で、OS の更新を何か月も止めている社員がいた。この状態の主なリスクと対策の組合せは？',c:['既知の脆弱性を突かれる：更新の適用状況を管理し、期限までに適用させる','通信速度が落ちる：回線を太くする','画面が見づらくなる：モニタを大きくする','電気代が上がる：PC の電源をこまめに切る'],p:'更新(パッチ)には、見つかった脆弱性の修正が含まれる。',steps:['更新しないと、すでに公開された弱点が残ったまま','攻撃方法が知られているので狙われやすい','会社として適用状況を確認し、遅れている PC に適用させる'],trap:'「更新すると動かなくなるかも」で止めがち。止めるなら期限と確認の仕組みを決める。',e:'パッチ管理は、組織として状況を把握することが大事。',w:{'通信速度が落ちる：回線を太くする':'OS の更新を止めることと通信速度は関係ない。','画面が見づらくなる：モニタを大きくする':'セキュリティのリスクではない。','電気代が上がる：PC の電源をこまめに切る':'更新を止めるリスクとは関係ない。'}}
+];
+
 /* ---- question bank ---- */
 const BANK={};
 Object.values(LESSONS).forEach(l=>(l.quiz||[]).forEach((q,i)=>{q.id=l.id+'-'+i;q.from=l.title;BANK[q.id]=q}));
 DRILL.forEach((q,i)=>{q.id='d-'+i;q.from=q.cat==='sec'?'セキュリティ':'実戦ドリル';BANK[q.id]=q});
 QX.forEach(q=>{q.from=['','擬似言語','アルゴリズム','データ構造','セキュリティ'][q.u]+'演習';if(!q.cat)q.cat='algo';BANK[q.id]=q});
+QY.forEach(q=>{q.from=q.pat==='blank'?'空欄穴埋め':q.pat==='case'?'セキュリティ事例':['','擬似言語','アルゴリズム','データ構造','セキュリティ'][q.u]+'演習';if(!q.cat)q.cat='algo';BANK[q.id]=q});
 Object.values(BANK).forEach(q=>{if(!q.cat){const lid=q.id.split('-')[0];q.cat=UNITS[4].ids.includes(lid)?'sec':lid==='intro'?'intro':'algo'}});
 const ORDER=UNITS.flatMap(u=>u.ids);
 Object.values(BANK).forEach(q=>{if(q.u!==undefined)return;const lid=q.id.split('-')[0];const ui=UNITS.findIndex(u=>u.ids.includes(lid));q.u=ui>=0?ui:(q.cat==='sec'?4:2)});
@@ -3392,6 +3618,7 @@ function viewHome(){
    '<button data-go="zukan"><span>📚</span><b>知識を整理したい</b><small>図解ずかんから</small></button></div></section>';
  }else{const ui=next?unitIdx(next):0;
   h+='<button class="btn primary wide nextbtn" style="--sec:'+(next?UCOLOR[ui]:'var(--acc)')+'" onclick="go(\''+(next||'moshi')+'\')">'+(next?'「'+esc(LESSONS[next].title)+'」に進む':'本番模試に挑む')+'</button>';}
+ {const nw0=P.wrong.filter(id=>BANK[id]).length;if(nw0)h+='<button class="wbanner" onclick="go(\'wrongs\')"><span class="wx">✕</span><span><b>間違えた問題 '+nw0+'問</b><small>一覧から1問ずつ解き直せます</small></span><span class="wgo">開く</span></button>'}
  h+='<div class="stats"><div class="stat"><span class="v">'+done+'<small>/'+ORDER.length+'</small></span><span class="k">クリアしたレッスン</span></div>'+
   (ed!=null&&ed>=0?'<div class="stat deadline"><span class="v">'+ed+'<small>日</small></span><span class="k">試験まで</span></div>':'<div class="stat"><span class="v">'+st+'<small>日</small></span><span class="k">連続学習</span></div>')+
   '<div class="stat"><span class="ring" style="--p:'+(xp%100)+'%"><span>'+level()+'</span></span><span class="k">'+btitle()+'</span></div></div>';
@@ -3413,8 +3640,8 @@ function viewHome(){
  const nw=P.wrong.filter(id=>BANK[id]).length;
  h+='<section class="sec"><h2 class="sh">練習する</h2><div class="tools">'+
   '<button class="tool main" onclick="go(\'moshi\')"><span class="ti">⏱</span><b>模擬試験</b><small>時間を計って本番の練習</small></button>'+
-  '<button class="tool" onclick="go(\'practice\')"><span class="ti">📝</span><b>問題演習</b><small>単元別に'+Object.values(BANK).filter(q=>q.cat!=='intro').length+'問</small></button>'+'<button class="tool" onclick="go(\'drill\')"><span class="ti">🎯</span><b>実戦ドリル</b><small>全問からランダムに10問</small></button>'+
-  '<button class="tool'+(nw?' alert':'')+'" onclick="go(\'review\')"><span class="ti">🔁</span><b>復習</b><small>'+(nw?'間違えた問題が '+nw+'問':'間違えた問題はありません')+'</small></button></div></section>';
+  '<button class="tool" onclick="go(\'practice\')"><span class="ti">📝</span><b>問題演習</b><small>単元別に'+Object.values(BANK).filter(q=>isMain(q)).length+'問</small></button>'+'<button class="tool" onclick="go(\'patterns\')"><span class="ti">🧩</span><b>よく出る問題形式</b><small>型ごとのコツと練習</small></button>'+'<button class="tool" onclick="go(\'drill\')"><span class="ti">🎯</span><b>実戦ドリル</b><small>全問からランダムに10問</small></button>'+
+  '<button class="tool'+(nw?' alert':'')+'" onclick="go(\''+(nw?'wrongs':'review')+'\')"><span class="ti">🔁</span><b>復習</b><small>'+(nw?'間違えた問題が '+nw+'問':'間違えた問題はありません')+'</small></button></div></section>';
  h+='<section class="sec"><h2 class="sh">調べる</h2><div class="tools">'+
   '<button class="tool main" onclick="go(\'guide\')"><span class="ti">🧭</span><b>解き方ガイド</b><small>読む順番・穴埋めのコツ・ワナ集</small></button>'+
   '<button class="tool" onclick="go(\'zukan\')"><span class="ti">📚</span><b>図解ずかん</b><small>'+Z.length+'枚の図で知識を整理</small></button>'+
@@ -3708,21 +3935,23 @@ function runQuiz(qs,{title,small,lessonId,back}){
   h+='<div class="qtext">'+esc(q.q).replace(/\n/g,'<br>')+'</div>';
   if(q.code)h+=qcodeHTML(q.code);
   if(q.p)h+='<div class="hintw"><button type="button" class="hintb" onclick="this.nextElementSibling.hidden=false;this.remove()">💡 ヒントを見る</button><div class="hintx" hidden>💡 '+esc(q.p)+'</div></div>';
-  h+='<div class="choices">'+opts.map((o,k)=>'<button class="ch" data-k="'+k+'"><span class="lb">'+KANA[k]+'</span><span class="tx">'+esc(o.t)+'</span></button>').join('')+'</div><div id="exp"></div></div>';
+  h+='<div class="choices">'+opts.map((o,k)=>'<button class="ch" data-k="'+k+'"><span class="lb">'+KANA[k]+'</span><span class="tx">'+esc(o.t)+'</span></button>').join('')+'</div><button type="button" class="dunno">🤷 わからない(答えを見る)</button><div id="exp"></div></div>';
   app.innerHTML=h;ctrl.innerHTML='';window.scrollTo(0,0);
   if(window._qt)clearInterval(window._qt);window._qt=null;const qc=document.getElementById('qclock');
   if(qc){const t0=Date.now();window._qt=setInterval(()=>{const e=Math.floor((Date.now()-t0)/1000);qc.textContent=Math.floor(e/60)+':'+String(e%60).padStart(2,'0');qc.classList.toggle('over',e>=300)},1000)}
-  app.querySelectorAll('.ch').forEach(b=>b.onclick=()=>{if(window._qt){clearInterval(window._qt);window._qt=null}const hb=app.querySelector('.hintb');if(hb)hb.remove();
-   const k=+b.dataset.k,ok=opts[k].ok;st.res[st.i]=ok;if(ok){burst(b);floatXP(b,10)}
+  const answer=b=>{if(window._qt){clearInterval(window._qt);window._qt=null}const hb=app.querySelector('.hintb');if(hb)hb.remove();const dnb=app.querySelector('.dunno');if(dnb)dnb.remove();
+   const k=b?+b.dataset.k:-1,ok=k>=0&&opts[k].ok;st.res[st.i]=ok;if(ok){burst(b);floatXP(b,10)}
    app.querySelectorAll('.ch').forEach((x,j)=>{x.disabled=true;if(opts[j].ok)x.classList.add('ok');else if(j===k)x.classList.add('ng')});
    if(ok){P.wrong=P.wrong.filter(x=>x!==q.id);P.okq=P.okq||{};P.okq[q.id]=1}else if(!P.wrong.includes(q.id))P.wrong.push(q.id);save();
    const CHEER_OK=['正解！','その通り！','ナイス！','いいね、正解！'],CHEER_NG=['おしい！','ここは要チェック。','ドンマイ、次で取り返そう。'];
-   document.getElementById('exp').innerHTML='<div class="exp '+(ok?'okx':'ngx')+'"><div class="vrow">'+mascot(ok?'happy':'sad')+'<span class="v '+(ok?'ok':'ng')+'">'+(ok?CHEER_OK[st.i%CHEER_OK.length]:CHEER_NG[st.i%CHEER_NG.length]+' 正解は「'+esc(q.c[0])+'」')+'</span></div>'+expBody(q)+(TT[q.id]?'<div class="vlabel" style="margin-top:10px">トレース表</div>'+miniTable(TT[q.id]):'')+'</div>'+termFigHTML(q,lessonId||q.id.split('-')[0]);
+   document.getElementById('exp').innerHTML='<div class="exp '+(ok?'okx':'ngx')+'"><div class="vrow">'+mascot(ok?'happy':'sad')+'<span class="v '+(ok?'ok':'ng')+'">'+(ok?CHEER_OK[st.i%CHEER_OK.length]:(k<0?'答えを確認しよう。':CHEER_NG[st.i%CHEER_NG.length])+' 正解は「'+esc(q.c[0])+'」')+'</span></div>'+(!ok&&k>=0&&q.w&&q.w[opts[k].t]?'<div class="xpick"><b>あなたが選んだ「'+esc(opts[k].t)+'」は…</b>'+esc(q.w[opts[k].t])+'</div>':'')+expBody(q)+(TT[q.id]?'<div class="vlabel" style="margin-top:10px">トレース表</div>'+miniTable(TT[q.id]):'')+'</div>'+termFigHTML(q,lessonId||q.id.split('-')[0]);
    const last=st.i===qs.length-1;
    ctrl.innerHTML='<div class="ctrl"><div class="in"><button class="cb main" id="qn">'+(last?'結果を見る':'次の問題 →')+'</button></div></div>';
    document.getElementById('qn').onclick=()=>{if(last)finish();else{st.i++;render()}};
+   if(!ok){const ex=document.querySelector('#exp .exp');if(ex){ex.insertAdjacentHTML('beforeend',missTagHTML(q));bindMissTag(ex,q)}}
    document.getElementById('exp').scrollIntoView({behavior:'smooth',block:'nearest'});
-  });
+  };
+  app.querySelectorAll('.ch').forEach(b=>b.onclick=()=>answer(b));const dn=app.querySelector('.dunno');if(dn)dn.onclick=()=>answer(null);
  }
  function finish(){
   const sc=st.res.filter(Boolean).length;
@@ -3796,8 +4025,9 @@ function viewKiroku(){
  let strip='';const d=new Date();d.setDate(d.getDate()-13);
  for(let i=0;i<14;i++){const k=dkey(d);const on=P.days[k];strip+='<div class="dd'+(on?' on':'')+(i===13?' today':'')+'"><i></i><span>'+(d.getMonth()+1)+'/'+d.getDate()+'</span></div>';d.setDate(d.getDate()+1)}
  h+='<div class="card"><div class="vlabel">この2週間</div><div class="strip">'+strip+'</div></div>';
+ h+=missHabitHTML();
  // unit accuracy
- {const ok=P.okq||{},wr=new Set(P.wrong);const rows=[1,2,3,4].map(u=>{const qs=Object.values(BANK).filter(q=>q.u===u&&q.cat!=='intro');const c=qs.filter(q=>ok[q.id]).length,w=qs.filter(q=>wr.has(q.id)).length;return {u,n:qs.length,c,w}});
+ {const ok=P.okq||{},wr=new Set(P.wrong);const rows=[1,2,3,4].map(u=>{const qs=Object.values(BANK).filter(q=>q.u===u&&isMain(q));const c=qs.filter(q=>ok[q.id]).length,w=qs.filter(q=>wr.has(q.id)).length;return {u,n:qs.length,c,w}});
   const tried=rows.filter(r=>r.c+r.w>0);const weak=tried.length?tried.slice().sort((a,b)=>(b.w/(b.c+b.w))-(a.w/(a.c+a.w))||a.c/a.n-b.c/b.n)[0]:null;
   h+='<div class="card"><div class="vlabel">単元ごとの到達度</div><div class="lsc">'+rows.map(r=>'<button onclick="go(\'practice-'+r.u+'\')"><span>'+UTITLE[r.u]+(r.w?' <small class="muted">復習待ち '+r.w+'</small>':'')+'</span><i><em style="width:'+(r.c/r.n*100)+'%;background:'+UCOLOR[r.u]+'"></em></i><b>'+r.c+'/'+r.n+'</b></button>').join('')+'</div>'+
   (weak&&weak.w?'<p class="small" style="margin:10px 0 0">いちばん間違いが多いのは<b>「'+UTITLE[weak.u]+'」</b>。<button class="glink" onclick="go(\'practice-'+weak.u+'\')">この単元を10問解く</button></p>':'<p class="small muted" style="margin:10px 0 0">「問題演習」で正解した問題がここに貯まります。</p>')+'</div>'}
@@ -3841,7 +4071,7 @@ async function shareApp(btn){const data={title:'科目B、ゼロから。',text:
  try{await navigator.clipboard.writeText(data.url);btn.textContent='✓ リンクをコピーしました'}catch(e){btn.textContent=data.url}}
 
 /* ---- 今日の1問 ---- */
-function dailyQ(){const ids=Object.keys(BANK).filter(k=>BANK[k].cat!=='intro').sort();const k=dkey();let h=0;for(const c of k)h=(h*31+c.charCodeAt(0))>>>0;return BANK[ids[h%ids.length]]}
+function dailyQ(){const ids=Object.keys(BANK).filter(k=>isMain(BANK[k])).sort();const k=dkey();let h=0;for(const c of k)h=(h*31+c.charCodeAt(0))>>>0;return BANK[ids[h%ids.length]]}
 
 /* ---- 模擬試験 ---- */
 let mockTimer=null;function stopMock(){if(mockTimer){clearInterval(mockTimer);mockTimer=null}}
@@ -3951,26 +4181,110 @@ function go(h){if(location.hash==='#'+h)route();else location.hash=h}
 
 /* ---- 問題演習(単元別) ---- */
 function viewPractice(){
- const all=Object.values(BANK).filter(q=>q.cat!=='intro');const ok=P.okq||{};
+ const all=Object.values(BANK).filter(q=>isMain(q));const ok=P.okq||{};
  let h=topbar('単元ごとに10問ずつ','問題演習','home')+'<div class="wrap"><div class="pintro">'+mascot('normal')+'<p>単元を選んで10問ずつ解こう。まだ正解していない問題から先に出るよ。解説は「ポイント → 解き方 → よくあるミス」の順。</p></div><div class="pgrid">';
  [1,2,3,4].forEach(u=>{const qs=all.filter(q=>q.u===u),n=qs.filter(q=>ok[q.id]).length;
   h+='<div class="pcard" style="--c:'+UCOLOR[u]+'"><div class="ph"><span class="uic">'+UABBR[u]+'</span><b>'+UTITLE[u]+'</b></div><div class="ubar"><i style="width:'+(n/qs.length*100)+'%"></i></div><small>正解済み '+n+' / '+qs.length+'問</small><div class="pbtn"><button class="cb main" onclick="go(\'practice-'+u+'\')">10問解く</button><button class="cb" onclick="go(\'practice-'+u+'-all\')">全'+qs.length+'問</button></div></div>'});
  const n=all.filter(q=>ok[q.id]).length;
+ {const tq=Object.values(BANK).filter(q=>q.cat==='term'),tn=tq.filter(q=>ok[q.id]).length;h+='<div class="pcard" style="--c:#7a55e0"><div class="ph"><span class="uic">語</span><b>用語チェック</b></div><div class="ubar"><i style="width:'+(tn/tq.length*100)+'%"></i></div><small>用語辞典から「意味 → 用語」の4択。正解済み '+tn+' / '+tq.length+'問</small><div class="pbtn"><button class="cb main" onclick="go(\'practice-terms\')">10問解く</button></div></div>'}
+ h+='<button class="patlink" onclick="go(\'patterns\')"><span>🧩</span><b>よく出る問題形式から選ぶ</b><small>空欄穴埋め・実行結果・回数・事例… 型ごとのコツつき</small></button>';
  h+='</div><div class="pcard" style="--c:var(--acc)"><div class="ph"><span class="uic">全</span><b>全単元ミックス</b></div><div class="ubar"><i style="width:'+(n/all.length*100)+'%"></i></div><small>正解済み '+n+' / '+all.length+'問</small><div class="pbtn"><button class="cb main" onclick="go(\'drill\')">ランダム10問</button></div></div></div>';
  app.innerHTML=h;ctrl.innerHTML=''}
-function practiceSet(u,allMode){const ok=P.okq||{};const qs=Object.values(BANK).filter(q=>q.cat!=='intro'&&q.u===u);
+function practiceTerms(){const ok=P.okq||{};const qs=Object.values(BANK).filter(q=>q.cat==='term');return shuffle(qs.filter(q=>!ok[q.id])).concat(shuffle(qs.filter(q=>ok[q.id]))).slice(0,10)}
+function practiceSet(u,allMode){const ok=P.okq||{};const qs=Object.values(BANK).filter(q=>isMain(q)&&q.u===u);
  if(allMode)return shuffle(qs);const a=shuffle(qs.filter(q=>!ok[q.id])),b=shuffle(qs.filter(q=>ok[q.id]));return a.concat(b).slice(0,10)}
+
+
+/* ================= 科目Aアプリから移植した学習機能 ================= */
+function isMain(q){return q&&(q.cat==='algo'||q.cat==='sec')}
+/* ---- 用語チェック(用語辞典から自動で作る「意味 → 用語」4択) ---- */
+(function(){
+ const zc=id=>Z.find(z=>z.id===id);const catOf=id=>(zc(id)||{}).cat||'x';
+ const rows=GLOSSB.filter(r=>zc(r[3])&&r[2]&&r[2].length>=6&&!r[2].includes(r[0]));
+ const steps=[7,23,61,97,131,17,43,89,5,11,29,53];
+ rows.forEach((r,i)=>{
+  const same=rows.filter(x=>catOf(x[3])===catOf(r[3])&&x[0]!==r[0]);const pool=same.length>=3?same:rows.filter(x=>x[0]!==r[0]);
+  const ds=[];for(const s of steps){const c=pool[(i+s)%pool.length];if(c&&!ds.includes(c[0])&&c[0]!==r[0]&&!r[2].includes(c[0]))ds.push(c[0]);if(ds.length===3)break}
+  if(ds.length<3)return;
+  const id='g-'+r[0];const w={};ds.forEach(d=>{const x=rows.find(y=>y[0]===d);w[d]='「'+d+'」は、'+x[2].replace(/。$/,'')+'。'});
+  BANK[id]={id,cat:'term',u:0,pat:'term',from:'用語チェック',q:'「'+r[2]+'」にあてはまる用語は？',c:[r[0]].concat(ds),w,
+   e:r[0]+(r[1]?'('+r[1]+')':'')+'：'+r[2].replace(/。$/,'')+'。下の図「'+(zc(r[3])||{}).t+'」で、仲間の言葉と一緒に確かめよう。'};
+  QFIG[id]=[r[3]]});
+})();
+/* ---- 問題の型(よく出る問い方) ---- */
+const PATS=[
+ {id:'blank',ic:'🧩',name:'空欄に入るものを選ぶ',freq:3,ask:'プログラム中の［ a ］に入れる正しい答えはどれか。',
+  tips:['空欄の行が「何をしたい行か」をコメントや問題文から1行で言う','空欄に各選択肢を入れて、小さな例(要素2〜3個)で1回だけ動かす','境目(最初・最後・ちょうど等しい値)で範囲外や1つずれにならないか確かめる','上書きされる前の値を使っているかに注意(a ← b の後の a は b)']},
+ {id:'trace',ic:'👣',name:'実行結果・変数の値を答える',freq:3,ask:'プログラムを実行したときの x の値／出力はどれか。',
+  tips:['変数ごとに列を作り、トレース表を書く','ループは1周ごとに1行。条件を判定した結果も書く','return したら関数はそこで終わる','再帰は「行き」と「帰り」で別々に書く']},
+ {id:'count',ic:'🔢',name:'回数・計算量を答える',freq:2,ask:'〜は何回実行されるか。計算量はどれか。',
+  tips:['小さい n(3〜5)で実際に数え、規則を見つける','二重ループは「外の回数 × 内の回数」、内側が i 回なら 1 + 2 + … + n','半分ずつ減る → log n、全部見る → n、全ペア → n²','比較の回数と交換の回数を取り違えない']},
+ {id:'case',ic:'🛡',name:'セキュリティの事例から対策を選ぶ',freq:3,ask:'この事例で、最も適切な対策はどれか。',
+  tips:['まず「何が起きたか」を攻撃名・事故の種類で1語にする','聞かれているのが「防ぐ」「被害を小さく」「再発防止」「最優先」のどれかを確かめる','どれも良さそうなときは、その事例の原因に直接効くものを選ぶ','「報告する」「注意する」だけの選択肢は、仕組みの対策より弱いことが多い']},
+ {id:'know',ic:'📖',name:'用語・しくみの説明を選ぶ',freq:2,ask:'〇〇の説明として、適切なものはどれか。',
+  tips:['選択肢を読む前に、その用語を「ひとことで」思い出す','似た用語(SPF／DKIM／DMARC など)は、キーワード1つで区別する','ほかの用語の説明になっている選択肢を先に消す']},
+ {id:'term',ic:'🔤',name:'用語チェック(意味 → 用語)',freq:1,ask:'この説明にあてはまる用語はどれか。',
+  tips:['説明の中のキーワードに印をつける','まぎらわしい仲間の言葉との違いを、図解ずかんで確かめる']}
+];
+function patOf(q){if(q.pat)return q.pat;const t=q.q+(q.code||'');
+ if(/［|空欄/.test(t))return 'blank';
+ if(/何回|計算量|O\(/.test(q.q))return 'count';
+ if(q.cat==='sec')return q.q.length>70?'case':'know';
+ if(q.code||/実行後|出力|戻り値|の値は/.test(q.q))return 'trace';
+ return 'know'}
+function viewPatterns(){
+ stopTimer();keyHandler=null;ctrl.innerHTML='';
+ const all=Object.values(BANK).filter(q=>isMain(q)||q.cat==='term');const ok=P.okq||{};
+ let h=topbar('科目Bでくり返し出る問い方','よく出る問題形式','practice')+'<div class="wrap"><div class="pintro">'+mascot('normal')+'<p>問い方の型を知っておくと、初めての問題でも「何を聞かれているか」がすぐわかる。型ごとにコツを読んで、その型だけ10問解いてみよう。</p></div>';
+ PATS.forEach(p=>{const qs=all.filter(q=>patOf(q)===p.id),n=qs.filter(q=>ok[q.id]).length;if(!qs.length)return;
+  h+='<details class="patc"><summary><span class="pic">'+p.ic+'</span><span class="pn2"><b>'+esc(p.name)+'</b><small>出やすさ '+'★'.repeat(p.freq)+'☆'.repeat(3-p.freq)+'　・ '+qs.length+'問(正解済み '+n+')</small></span></summary>'+
+   '<div class="pask">例：'+esc(p.ask)+'</div><ol class="ptips">'+p.tips.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ol>'+
+   '<div class="pbtn"><button class="cb main" onclick="go(\'pat-'+p.id+'\')">この形式を10問</button></div></details>'});
+ app.innerHTML=h+'</div>'}
+function patSet(id){const ok=P.okq||{};const qs=Object.values(BANK).filter(q=>(isMain(q)||q.cat==='term')&&patOf(q)===id);
+ return shuffle(qs.filter(q=>!ok[q.id])).concat(shuffle(qs.filter(q=>ok[q.id]))).slice(0,10)}
+/* ---- なぜ間違えた？(間違え方のくせ) ---- */
+const MISS_TAGS=[
+ ['read','問題文・条件の読み違い','問題文の「〜でないもの」「最も」「最優先」に線を引いてから選択肢を読む。条件式は and / or と不等号の向きを声に出して読む。'],
+ ['trace','変数の追いかけミス','頭の中でやらずに、変数ごとの列を作ってトレース表に書く。代入のたびに古い値を消して新しい値を書く。'],
+ ['edge','回数・境目(1つずれ)','最初の1周と最後の1周だけを先に確かめる。「から 〜 まで」は両端を含む。< と ≤ は具体的な数で試す。'],
+ ['know','用語・しくみを知らなかった','解説の下の図で用語を確かめ、用語辞典に戻って仲間の言葉と一緒に覚える。'],
+ ['guess','時間切れ・勘で選んだ','わからないときは「わからない」で答えを見てよい。勘で当たると復習に入らず、同じ所でまた迷う。']];
+function missTagHTML(q){const cur=(P.mtag||{})[q.id];
+ return '<div class="mtag"><div class="mtl">なぜ間違えた？ 選ぶと、次に効くコツが出るよ</div><div class="mchips">'+MISS_TAGS.map(([k,l])=>'<button type="button" class="mchip'+(cur===k?' on':'')+'" data-m="'+k+'">'+esc(l)+'</button>').join('')+'</div><div class="madv">'+(cur?'💡 '+esc(MISS_TAGS.find(t=>t[0]===cur)[2]):'')+'</div></div>'}
+function bindMissTag(box,q){box.querySelectorAll('.mchip').forEach(b=>b.onclick=()=>{P.mtag=P.mtag||{};P.mtc=P.mtc||{};const old=P.mtag[q.id];if(old)P.mtc[old]=Math.max(0,(P.mtc[old]||1)-1);
+ P.mtag[q.id]=b.dataset.m;P.mtc[b.dataset.m]=(P.mtc[b.dataset.m]||0)+1;save();
+ box.querySelectorAll('.mchip').forEach(x=>x.classList.toggle('on',x===b));box.querySelector('.madv').textContent='💡 '+MISS_TAGS.find(t=>t[0]===b.dataset.m)[2]})}
+function missHabitHTML(){const c=P.mtc||{};const tot=MISS_TAGS.reduce((s,t)=>s+(c[t[0]]||0),0);
+ if(!tot)return '<div class="card"><div class="vlabel">間違え方のくせ</div><p class="small muted" style="margin:6px 0 0">問題を間違えたときに「なぜ間違えた？」を選ぶと、ここに自分のくせが出ます。</p></div>';
+ const top=MISS_TAGS.slice().sort((a,b)=>(c[b[0]]||0)-(c[a[0]]||0));
+ return '<div class="card"><div class="vlabel">間違え方のくせ</div><div class="lsc">'+top.filter(t=>c[t[0]]).map(t=>'<div class="mrow"><span>'+esc(t[1])+'</span><i><em style="width:'+((c[t[0]]||0)/tot*100)+'%"></em></i><b>'+(c[t[0]]||0)+'</b></div>').join('')+'</div><p class="small" style="margin:10px 0 0"><b>いちばん多い「'+esc(top[0][1])+'」へのコツ：</b>'+esc(top[0][2])+'</p></div>'}
+/* ---- 間違えた問題の一覧(1問ずつ解き直せる) ---- */
+function viewWrongs(){
+ stopTimer();keyHandler=null;ctrl.innerHTML='';
+ const ids=P.wrong.filter(id=>BANK[id]).slice().reverse();const mt=P.mtag||{};
+ let h=topbar('新しく間違えた順','間違えた問題','home')+'<div class="wrap">';
+ if(!ids.length){app.innerHTML=h+'<div class="empty-note">間違えた問題はありません 🎉<br>問題演習や模擬試験で間違えると、ここに並びます。</div></div>';return}
+ h+='<p class="small muted">正解すると一覧から消えます。タップでその1問だけ解き直せます。</p><div class="wlist">'+ids.map(id=>{const q=BANK[id];const tg=mt[id]?MISS_TAGS.find(t=>t[0]===mt[id]):null;
+  return '<button class="wi" onclick="go(\'redo-'+id+'\')"><span class="wq">'+esc(q.q.split('\n')[0]).slice(0,60)+'</span><small>'+esc(q.from||'')+(tg?'　・ '+esc(tg[1]):'')+'</small><span class="wgo">解く</span></button>'}).join('')+'</div>';
+ app.innerHTML=h+'</div>';
+ ctrl.innerHTML='<div class="ctrl"><div class="in"><button class="cb main" onclick="go(\'review\')">まとめて復習する('+ids.length+'問)</button></div></div>'}
 
 function route(){
  stopTimer();stopMock();keyHandler=null;window.scrollTo(0,0);document.documentElement.style.removeProperty('--uc');
  const h=(location.hash||'').slice(1)||'home';
  const TABMAP={home:'home',zukan:'zukan',yougo:'zukan',cheat:'zukan',guide:'zukan',moshi:'moshi',kiroku:'kiroku'};
- setTabs(h.startsWith('z-')?'zukan':TABMAP[h]!==undefined?TABMAP[h]:(LESSONS[h]||h.startsWith('quiz-')||['drill','review','daily','practice'].includes(h)||h.startsWith('practice-')?null:'home'));
+ setTabs(h.startsWith('z-')?'zukan':TABMAP[h]!==undefined?TABMAP[h]:(LESSONS[h]||h.startsWith('quiz-')||['drill','review','daily','practice','patterns','wrongs'].includes(h)||/^(practice|pat|redo)-/.test(h)?null:'home'));
  if(LESSONS[h])return viewLesson(h);
  if(h.startsWith('quiz-')&&LESSONS[h.slice(5)]){const id=h.slice(5);const l=LESSONS[id];return runQuiz(l.quiz,{title:l.title,small:'確認問題',lessonId:id,back:id})}
- if(h==='drill')return runQuiz(shuffle(Object.values(BANK).filter(q=>q.cat!=='intro')).slice(0,10),{title:'実戦ドリル',small:'ランダム10問'});
+ if(h==='drill')return runQuiz(shuffle(Object.values(BANK).filter(q=>isMain(q))).slice(0,10),{title:'実戦ドリル',small:'ランダム10問'});
  if(h==='review')return runQuiz(shuffle(P.wrong.filter(id=>BANK[id]).map(id=>BANK[id])),{title:'復習',small:'間違えた問題'});
  if(h==='practice')return viewPractice();
+ if(h==='patterns')return viewPatterns();
+ if(h==='wrongs')return viewWrongs();
+ if(h.startsWith('pat-')){const pid=h.slice(4),pp=PATS.find(x=>x.id===pid);if(pp)return runQuiz(patSet(pid),{title:pp.name,small:'よく出る問題形式',back:'patterns'})}
+ if(h.startsWith('redo-')){const q=BANK[h.slice(5)];if(q)return runQuiz([q],{title:'解き直し',small:'間違えた問題',back:'wrongs'})}
+ if(h==='practice-terms'){document.documentElement.style.setProperty('--uc','#7a55e0');return runQuiz(practiceTerms(),{title:'用語チェック',small:'問題演習',back:'practice'})}
  if(h.startsWith('practice-')){const m=h.split('-'),u=+m[1];if(u>=1&&u<=4){document.documentElement.style.setProperty('--uc',UCOLOR[u]);return runQuiz(practiceSet(u,m[2]==='all'),{title:UTITLE[u],small:'問題演習',back:'practice'})}}
  if(h==='cheat')return viewCheat();
  if(h==='kiroku')return viewKiroku();
